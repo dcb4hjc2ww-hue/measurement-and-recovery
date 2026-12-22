@@ -1,0 +1,40 @@
+# What can a measurement recover?
+
+[Download all 55 files](Fairweather-Measurement-and-Recovery-v2.zip) · Extract the archive before running the checks. Paths below are inside the archive.
+
+**Gregory Fairweather · Regis University**  
+Independent research collection · 21 December 2026
+
+Two different inputs can produce the same observation. To test a shortcut, specify which inputs are allowed, what the observer chooses and what must be recovered. A collision rules out recovery. An explicit inverse, a positive separation or a rank certificate can establish it under the stated assumptions.
+
+| Study | Result | Evidence and boundary |
+|---|---|---|
+| Folds and reconstruction (`folds/README.md`) | Even-origin squares on a cyclic 2m by 2m array miss exactly m parameters. Adding m selected rectangles recovers them. A finite Hankel array needs just one more endpoint. | Written proofs, Lean lemmas and exact examples. Positive moment sequences can still collide. |
+| Arithmetic spectra (`spectrum/README.md`) | Doubling a dyadic period multiplies the arithmetic coefficient by g/2. The three-shift filter suppresses primitive thirds. | Written limit proof, Lean algebra and numerical replay. The final twisted image is a separate calculation. |
+| Seven receivers (`receivers/README.md`) | Two controlled phase changes distinguish 64 sign patterns up to reversal with minimum power gap 102. One tunable shell cannot. | Lean checks the finite code and collision witnesses for the specified inputs. |
+| Grid matching (`grid/README.md`) | A uniform lower bound of 12 on eventual recurrence order for every width at least five. | Computer-assisted argument with Lean matrix lemmas. The conjectured exponential rate remains open. |
+| Ordered divisors (`number-theory/README.md`) | A prime-power factor reduces a search for two ordered indices to a smaller divisor test. | Lean equivalence under explicit hypotheses. No general weird-number existence conclusion. |
+
+## Where the threads meet
+
+In the grid problem the observer has only ordinary free-boundary totals. A detector that separates inputs after we change the phases answers a different question. The positive-moment collision in the first study explains why generic measurement recovery alone cannot finish the grid proof. The needed step is to prove that the actual next grid vector lies outside the span of its predecessors at every target size.
+
+Earlier companion work includes [integer distances at the first fold](https://github.com/dcb4hjc2ww-hue/folded-distances) and [the St. Thomas Aquinas all-width conjecture](https://github.com/dcb4hjc2ww-hue/aquinas-all-width). The first studies distances on a torus. The square-window results here concern sums of entries.
+
+## Reproduction
+
+See the declaration index (`THEOREMS.md`). Each Lean file is a separate example. Some reuse names and should not be imported into one namespace. Run the commands below from this directory with a built Mathlib v4.36.0 project, Lean 4.36.0, Python 3.10 or later with NumPy and a C++17 compiler supporting __builtin_popcount. Keep assertions enabled.
+
+    bash verify.sh /absolute/path/to/built-mathlib-project
+
+The script works on temporary copies for the numerical checks. Floating-point results may differ in their last digits. The package does not require the original artwork or access to research notebooks.
+
+## Credit
+
+Gregory Fairweather proposed the questions about folded grids, skipped measurements, mirror symmetries, layered spectra and translating seven dwellings into integer shells. AI assistance contributed mathematical formulations, derivations, software, verification and drafting. The philosophical method draws on [Aquinas, Summa Theologiae I–II, q. 14, a. 5](https://www.newadvent.org/summa/2014.htm#article5). The seven dwellings draw on Teresa of Ávila, *Interior Castle*, First Mansions, chapter 1. These sources motivate questions. The proofs use the stated mathematical assumptions. No institutional endorsement, physical detection, historical priority or peer review is claimed.
+
+## Supplement
+
+Shifted boundaries (`folds/skew/README.md`) gives a general recovery formula and an integer inverse. Run `python3 folds/skew/check.py` separately. Written proof and 128 finite checks.
+
+Archive SHA-256 `bfc251b1ec485ed141bbc08107035f58d9c28b5655a1a32207c874d6e4d363d2`
