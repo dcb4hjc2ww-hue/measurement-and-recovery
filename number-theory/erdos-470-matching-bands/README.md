@@ -7,6 +7,12 @@ AI-assisted review draft. No priority claim or institutional endorsement.
 
 ## Latest result
 
+[Four nearby primes and the cost of a miss](Outer.md) tests up to four pairs per label. A miss forces two prime-free intervals across fixed boundaries. The resulting **conditional** threshold for the local sum of squared gaps rises from 1/32 to 1/13. We do not know whether the primes meet this requirement infinitely often.
+
+[Lean](Outer.lean) verifies the margin identities in inequality form, the primitive-weird certificate, the example 33,736,064 and the weighted square bound. The accompanying note proves the placement and limiting argument on paper. The [replay](outer-results.json) finds 14,819 successful labels across three methods, up from 11,818 using only the ordered-score test. These are counts of search labels, not distinct numbers.
+
+## Previous result
+
 [What a missed prime pair costs](Adaptive.md) uses the stronger ordered-score test already proved in this package. Each failure forces empty intervals whose lengths must fit into the nearby prime gaps. In 97 finite windows, a new test that looks only at the largest gaps certifies at least one match in 40 windows. A [sharpness example](Sharpness.md) shows exactly why the overall density of primes alone cannot settle this question.
 
 [Adaptive.lean](Adaptive.lean) formalizes the finite inequalities under explicit gap-capacity hypotheses. The [new audit](adaptive-verification.json) records 12 additional declarations and rechecks the original ordered-pair implication. The placement of the intervals, the limiting arguments and the example for general sequences are written proofs. **We still need matches at unbounded exponents.**
@@ -69,6 +75,10 @@ Use the pinned Lean toolchain and dependencies. Use Python 3.10 or newer with on
 ~~~sh
 lake build
 lake env lean -o Adaptive.olean Adaptive.lean
+lake env lean -o Outer.olean Outer.lean
+LEAN_PATH="$PWD:$(lake env printenv LEAN_PATH)" leanchecker -v Outer
+python3 -B outer_scan.py > replay-outer.json
+cmp outer-results.json replay-outer.json
 python3 -B check.py > replay.json
 cmp results.json replay.json
 python3 -B gaps.py > replay-gaps.json
