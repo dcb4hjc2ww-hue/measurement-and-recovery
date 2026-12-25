@@ -1,0 +1,20 @@
+{
+  "module": "DelayedFailure",
+  "theorem": "Delayed.unbounded_first_failure",
+  "toolchain": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "ndjson_sha256": "adf13b29554d67c5eab4abc901a103f61a3b5c75a2ba53f7fbcc4ad4c90d7215",
+  "bytes": 46366429,
+  "export_axiom_count": 3,
+  "checks": {
+    "con-ron": {
+      "command": [
+        "con-ron",
+        "--verified",
+        "--jobs=1",
+        "theorem.ndjson"
+      ],
+      "exit": 0,
+      "tail": "con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\ncon-ron: accepted 10990 declarations (--verified)\n"
+    }
+  }
+}

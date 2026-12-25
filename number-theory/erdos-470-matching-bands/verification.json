@@ -1,0 +1,52 @@
+{
+  "status": "pass",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem_axioms": {
+    "PrimeBands.matched": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PrimeBands.split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PrimeBands.infinite_if": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PrimeBands.coverage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PrimeBands.infinite_of_coverage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PrimeBands.example25": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_hashes": {
+    "Solution.lean": "7443ccbc15c88cdb695059f0f1f90b1e4014966cc2265d630ad7ea9f3bb66e7c",
+    "Bands.lean": "a2afe9e7d8dfbef9a4daead359f2a35007897bbde702a75a4e81938b253860a1",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "lake-manifest.json": "008aa462e4962ee28b82d92e15f629d6813da8db29a61211d31a59e42f2f2741",
+    "lakefile.toml": "b24d8ac0f2d1eb6f8fbc0de7ce5316b1d08216bbd98dca6aa33cbf58b83b266d"
+  },
+  "combined_sha256": "b8f9ad017962b4ec60d57328a673743b9db6cd089308866a943546eb5c55c61d",
+  "combined": "Solution.lean, one newline and Bands.lean after removing the first import line. The separate build and the combined kernel audit gave identical axiom lists.",
+  "stages": {
+    "build-Combined": 0,
+    "kernel": 0,
+    "axioms": 0
+  },
+  "scope": "Six declarations only. The infinitude conclusions require explicit hypotheses. The analytic notes have not been verified by Lean."
+}

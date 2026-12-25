@@ -1,0 +1,14 @@
+name = "prime_bands"
+version = "1.0.0"
+defaultTargets = ["Bands"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Bands"

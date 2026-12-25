@@ -1,0 +1,8 @@
+.lake/
+.proof-replay*/
+__pycache__/
+*.pyc
+*.olean
+.env*
+.DS_Store
+*.cnf

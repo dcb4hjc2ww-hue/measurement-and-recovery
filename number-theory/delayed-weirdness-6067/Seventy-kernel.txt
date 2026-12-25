@@ -1,0 +1,6 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Seventy SHA-256 8954d057a5bf2eedcb7dc1702c91568ceaedaf7ba76767ed191b3a8c56f10830
+'PrimePowerLifts.seventy_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Seventy
+Kernel replay passed.
