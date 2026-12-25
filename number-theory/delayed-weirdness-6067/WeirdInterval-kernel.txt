@@ -1,0 +1,6 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+WeirdInterval SHA-256 5242c454ff7bf00767948c652c7295f5939f88a8114518f3cf630c5bfacab5ca
+'WeirdInterval.coprime_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying WeirdInterval
+Kernel replay passed.

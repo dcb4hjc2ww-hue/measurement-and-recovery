@@ -1,0 +1,418 @@
+{
+  "band": "ceil(sqrt(x)) <= t < 2 ceil(sqrt(x))",
+  "total_pairs": 9188,
+  "rows": [
+    {
+      "k": 5,
+      "x": 63,
+      "T": 8,
+      "left_labels": 1,
+      "right_labels": 3,
+      "common_labels": 1,
+      "pigeonhole_min": 0,
+      "prime_pairs": 1,
+      "example": {
+        "t": 12,
+        "p": 97,
+        "q": 179,
+        "n": "555616",
+        "u": 29,
+        "v": 53,
+        "h": 0
+      }
+    },
+    {
+      "k": 6,
+      "x": 127,
+      "T": 12,
+      "left_labels": 0,
+      "right_labels": 0,
+      "common_labels": 0,
+      "pigeonhole_min": 0,
+      "prime_pairs": 0,
+      "example": null
+    },
+    {
+      "k": 7,
+      "x": 255,
+      "T": 16,
+      "left_labels": 0,
+      "right_labels": 2,
+      "common_labels": 0,
+      "pigeonhole_min": 0,
+      "prime_pairs": 0,
+      "example": null
+    },
+    {
+      "k": 8,
+      "x": 511,
+      "T": 23,
+      "left_labels": 1,
+      "right_labels": 3,
+      "common_labels": 0,
+      "pigeonhole_min": 0,
+      "prime_pairs": 0,
+      "example": null,
+      "left": {
+        "39": [
+          857
+        ]
+      },
+      "right": {
+        "23": [
+          1201
+        ],
+        "43": [
+          1279
+        ],
+        "44": [
+          1283
+        ]
+      }
+    },
+    {
+      "k": 9,
+      "x": 1023,
+      "T": 32,
+      "left_labels": 0,
+      "right_labels": 7,
+      "common_labels": 0,
+      "pigeonhole_min": 0,
+      "prime_pairs": 0,
+      "example": null
+    },
+    {
+      "k": 10,
+      "x": 2047,
+      "T": 46,
+      "left_labels": 4,
+      "right_labels": 7,
+      "common_labels": 0,
+      "pigeonhole_min": 0,
+      "prime_pairs": 0,
+      "example": null,
+      "left": {
+        "72": [
+          3617
+        ],
+        "70": [
+          3623
+        ],
+        "53": [
+          3677
+        ],
+        "49": [
+          3691
+        ]
+      },
+      "right": {
+        "47": [
+          4583
+        ],
+        "58": [
+          4643
+        ],
+        "59": [
+          4649
+        ],
+        "65": [
+          4679
+        ],
+        "75": [
+          4729
+        ],
+        "76": [
+          4733
+        ],
+        "88": [
+          4789
+        ]
+      }
+    },
+    {
+      "k": 11,
+      "x": 4095,
+      "T": 64,
+      "left_labels": 7,
+      "right_labels": 12,
+      "common_labels": 1,
+      "pigeonhole_min": 0,
+      "prime_pairs": 1,
+      "example": {
+        "t": 81,
+        "p": 7451,
+        "q": 9091,
+        "n": "138725459968",
+        "u": 739,
+        "v": 901,
+        "h": 0
+      }
+    },
+    {
+      "k": 12,
+      "x": 8191,
+      "T": 91,
+      "left_labels": 12,
+      "right_labels": 16,
+      "common_labels": 4,
+      "pigeonhole_min": 0,
+      "prime_pairs": 4,
+      "example": {
+        "t": 92,
+        "p": 15241,
+        "q": 17707,
+        "n": "1105397297152",
+        "u": 1141,
+        "v": 1325,
+        "h": 0
+      }
+    },
+    {
+      "k": 13,
+      "x": 16383,
+      "T": 128,
+      "left_labels": 11,
+      "right_labels": 17,
+      "common_labels": 5,
+      "pigeonhole_min": 0,
+      "prime_pairs": 5,
+      "example": {
+        "t": 140,
+        "p": 30757,
+        "q": 35053,
+        "n": "8832000991232",
+        "u": 2009,
+        "v": 2287,
+        "h": 1
+      }
+    },
+    {
+      "k": 14,
+      "x": 32767,
+      "T": 182,
+      "left_labels": 29,
+      "right_labels": 36,
+      "common_labels": 1,
+      "pigeonhole_min": 0,
+      "prime_pairs": 1,
+      "example": {
+        "t": 234,
+        "p": 61843,
+        "q": 69691,
+        "n": "70613410004992",
+        "u": 3691,
+        "v": 4157,
+        "h": 1
+      }
+    },
+    {
+      "k": 15,
+      "x": 65535,
+      "T": 256,
+      "left_labels": 49,
+      "right_labels": 50,
+      "common_labels": 12,
+      "pigeonhole_min": 0,
+      "prime_pairs": 12,
+      "example": {
+        "t": 326,
+        "p": 124847,
+        "q": 137941,
+        "n": "564314768244736",
+        "u": 6223,
+        "v": 6871,
+        "h": 2
+      }
+    },
+    {
+      "k": 16,
+      "x": 131071,
+      "T": 363,
+      "left_labels": 76,
+      "right_labels": 90,
+      "common_labels": 22,
+      "pigeonhole_min": 0,
+      "prime_pairs": 22,
+      "example": {
+        "t": 365,
+        "p": 252713,
+        "q": 272299,
+        "n": "4509761351647232",
+        "u": 9429,
+        "v": 10157,
+        "h": 1
+      }
+    },
+    {
+      "k": 17,
+      "x": 262143,
+      "T": 512,
+      "left_labels": 125,
+      "right_labels": 128,
+      "common_labels": 31,
+      "pigeonhole_min": 0,
+      "prime_pairs": 35,
+      "example": {
+        "t": 519,
+        "p": 508297,
+        "q": 541309,
+        "n": "36063902534598656",
+        "u": 15989,
+        "v": 17023,
+        "h": 2
+      }
+    },
+    {
+      "k": 18,
+      "x": 524287,
+      "T": 725,
+      "left_labels": 177,
+      "right_labels": 222,
+      "common_labels": 57,
+      "pigeonhole_min": 0,
+      "prime_pairs": 67,
+      "example": {
+        "t": 727,
+        "p": 1021673,
+        "q": 1076921,
+        "n": "288426848113917952",
+        "u": 26901,
+        "v": 28347,
+        "h": 4
+      }
+    },
+    {
+      "k": 19,
+      "x": 1048575,
+      "T": 1024,
+      "left_labels": 283,
+      "right_labels": 296,
+      "common_labels": 84,
+      "pigeonhole_min": 0,
+      "prime_pairs": 95,
+      "example": {
+        "t": 1032,
+        "p": 2051641,
+        "q": 2144717,
+        "n": "2306966463760039936",
+        "u": 45509,
+        "v": 47567,
+        "h": 3
+      }
+    },
+    {
+      "k": 20,
+      "x": 2097151,
+      "T": 1449,
+      "left_labels": 466,
+      "right_labels": 503,
+      "common_labels": 166,
+      "pigeonhole_min": 0,
+      "prime_pairs": 196,
+      "example": {
+        "t": 1452,
+        "p": 4117691,
+        "q": 4273807,
+        "n": "18453067590152486912",
+        "u": 76611,
+        "v": 79505,
+        "h": 5
+      }
+    },
+    {
+      "k": 21,
+      "x": 4194303,
+      "T": 2048,
+      "left_labels": 743,
+      "right_labels": 774,
+      "common_labels": 280,
+      "pigeonhole_min": 0,
+      "prime_pairs": 340,
+      "example": {
+        "t": 2049,
+        "p": 8259521,
+        "q": 8521781,
+        "n": "147609782325138685952",
+        "u": 129085,
+        "v": 133175,
+        "h": 4
+      }
+    },
+    {
+      "k": 22,
+      "x": 8388607,
+      "T": 2897,
+      "left_labels": 1184,
+      "right_labels": 1220,
+      "common_labels": 502,
+      "pigeonhole_min": 0,
+      "prime_pairs": 668,
+      "example": {
+        "t": 2897,
+        "p": 16559617,
+        "q": 17000593,
+        "n": "1180794340414874189824",
+        "u": 217597,
+        "v": 223379,
+        "h": 6
+      }
+    },
+    {
+      "k": 23,
+      "x": 16777215,
+      "T": 4096,
+      "left_labels": 1791,
+      "right_labels": 1866,
+      "common_labels": 818,
+      "pigeonhole_min": 0,
+      "prime_pairs": 1197,
+      "example": {
+        "t": 4098,
+        "p": 33187667,
+        "q": 33929377,
+        "n": "9445881857334493315072",
+        "u": 366763,
+        "v": 374947,
+        "h": 6
+      }
+    },
+    {
+      "k": 24,
+      "x": 33554431,
+      "T": 5793,
+      "left_labels": 2888,
+      "right_labels": 3004,
+      "common_labels": 1474,
+      "pigeonhole_min": 99,
+      "prime_pairs": 2224,
+      "example": {
+        "t": 5793,
+        "p": 66491107,
+        "q": 67738199,
+        "n": "75564376814403650060288",
+        "u": 617755,
+        "v": 629337,
+        "h": 2
+      }
+    },
+    {
+      "k": 25,
+      "x": 67108863,
+      "T": 8192,
+      "left_labels": 4438,
+      "right_labels": 4540,
+      "common_labels": 2525,
+      "pigeonhole_min": 786,
+      "prime_pairs": 4320,
+      "example": {
+        "t": 8195,
+        "p": 133177103,
+        "q": 135274721,
+        "n": "604499717087532853231616",
+        "u": 1040623,
+        "v": 1056995,
+        "h": 9
+      }
+    }
+  ]
+}

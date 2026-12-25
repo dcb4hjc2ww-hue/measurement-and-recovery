@@ -1,6 +1,6 @@
 # What can a measurement recover?
 
-[Download all 55 files](Fairweather-Measurement-and-Recovery-v2.zip) · Extract the archive before running the checks. Paths below are inside the archive.
+[Download the original 55 files](Fairweather-Measurement-and-Recovery-v2.zip) · Extract the archive before running the checks. The five studies in the first table are inside the archive. The three additions below have their own source directories.
 
 **Gregory Fairweather · Regis University**  
 Independent research collection · 21 December 2026
@@ -15,13 +15,21 @@ Two different inputs can produce the same observation. To test a shortcut, speci
 | Grid matching (`grid/README.md`) | A uniform lower bound of 12 on eventual recurrence order for every width at least five. | Computer-assisted argument with Lean matrix lemmas. The conjectured exponential rate remains open. |
 | Ordered divisors (`number-theory/README.md`) | A prime-power factor reduces a search for two ordered indices to a smaller divisor test. | Lean equivalence under explicit hypotheses. No general weird-number existence conclusion. |
 
+## Three number theory studies · 25 December 2026
+
+These AI-assisted research notes include Lean sources and reproducibility instructions. Each directory specifies its own dependencies and checks. The results are offered for review without a claim of priority.
+
+- [Delayed loss of weirdness](number-theory/delayed-weirdness-6067/) proves that for every bound there is a starting number whose first failure of weirdness under repeated multiplication by 6067 comes later than that bound. The starting number can change with the bound.
+- [Identifying a hidden power of two](number-theory/Lean-sparse-search/) gives an exact criterion for a finite list, odd multiplier cap, round count and test budget. Raising the largest power can improve feasibility only for the original pair {1, 2}.
+- [Matching prime bands for Erdős 470(ii)](number-theory/erdos-470-matching-bands/) proves a sufficient condition and supplies a finite computation. The missing step is to show that matches occur at unbounded exponents. Neither part of Erdős 470 is claimed solved.
+
 ## Where the threads meet
 
 In the grid problem the observer has only ordinary free-boundary totals. A detector that separates inputs after we change the phases answers a different question. The positive-moment collision in the first study explains why generic measurement recovery alone cannot finish the grid proof. The needed step is to prove that the actual next grid vector lies outside the span of its predecessors at every target size.
 
 Earlier companion work includes [integer distances at the first fold](https://github.com/dcb4hjc2ww-hue/folded-distances) and [the St. Thomas Aquinas all-width conjecture](https://github.com/dcb4hjc2ww-hue/aquinas-all-width). The first studies distances on a torus. The square-window results here concern sums of entries.
 
-## Reproduction
+## Reproducing the original five studies
 
 See the declaration index (`THEOREMS.md`). Each Lean file is a separate example. Some reuse names and should not be imported into one namespace. Run the commands below from this directory with a built Mathlib v4.36.0 project, Lean 4.36.0, Python 3.10 or later with NumPy and a C++17 compiler supporting __builtin_popcount. Keep assertions enabled.
 

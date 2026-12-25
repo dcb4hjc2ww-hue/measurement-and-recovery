@@ -1,0 +1,261 @@
+{
+  "dependencies": {
+    "Cli": "6130a47896ce867c6a4a55373441e59e565bad0f",
+    "LeanSearchClient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+    "Qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+    "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+    "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+    "importGraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+    "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957"
+  },
+  "fc_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "inputs": {
+    "DivisorProbe.lean": "693b40864291decb65d912cbb79e9385954877e48968efa7e77fc8cab5df3ae1",
+    "OddProbe.lean": "fccb0a8b36b34dfb841da76531c01399028a598336b8c810e10d1cfab7fe4fc5",
+    "lake-manifest.json": "c8ffc0d59f492007162fe54c68396e4b9f2f305fcf69210a7fbaf0b18fcd8cd9",
+    "lakefile.toml": "738c804c3de5a7e7146e87ae08e0274dd117d52f477e08cd3dd9f3260cdc579c",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+  },
+  "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "modules": [
+    "OddProbe",
+    "DivisorProbe"
+  ],
+  "status": "pass",
+  "theorem_axioms": {
+    "DivisorWindow.approach": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.balanced_max": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.batch_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.binary_deficit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.bounded_binary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.diminishing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.exact_batch_capacity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.exact_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.exact_feedback_cost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.exists_peak": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.failure_boundary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.first_cut": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.first_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.gain_chain": [
+      "propext"
+    ],
+    "DivisorWindow.hits_eq_of_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.initial_obstruction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.large_rough": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.least_cut": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.live_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.move_gain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.move_largest": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.optimal_rounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.pass_down": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.pass_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.path_schedule": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.peak_test": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.prefix_cuts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.prime_chain": [
+      "propext",
+      "Quot.sound"
+    ],
+    "DivisorWindow.prime_reading": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.proper_gain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.ratio_step": [
+      "propext"
+    ],
+    "DivisorWindow.restricted_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.search_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.searchable_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.separate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.separate_multiple": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.sigmaSum_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.sparse_search": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.strict_prime_gain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.thirty_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DivisorWindow.thirty_two_bounded": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OddProbe.deficit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OddProbe.prime_test": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OddProbe.separates_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OddProbe.sparse_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OddProbe.thirty_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OddProbe.three_powers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "toolchain": "leanprover/lean4:v4.33.1"
+}

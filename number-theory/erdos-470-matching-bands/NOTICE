@@ -1,0 +1,25 @@
+Matching prime bands for primitive weird numbers
+Gregory Fairweather, Regis University
+25 December 2026
+
+Solution.lean incorporates material under the Apache License, Version 2.0.
+A copy of the terms for that material is supplied in LICENSE.upstream.
+
+Copyright 2025 The Formal Conjectures Authors.
+The definition of Erdos470.PrimitiveWeird follows
+https://github.com/google-deepmind/formal-conjectures
+Revision 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+FormalConjectures/ErdosProblems/470.lean
+Changes include a standalone module, imports, comments and placement of
+the definition.
+
+The Erdos470.TwoPowPQ section adapts Erdos470TwoPowPQ.lean by kevin132046-ui.
+https://github.com/kevin132046-ui/erdos-470-lean
+Source Git blob cb1c67986d7a98ee88b03bc8461ec13827ff05d7
+Changes include imports, module layout and comments for a combined file.
+
+Further development and tests by Gregory Fairweather with AI assistance.
+See README.md for research references and the scope of the claims.
+The included license records upstream terms. No separate license has
+been chosen for the original contributions in this review package.
+No institutional endorsement is implied.

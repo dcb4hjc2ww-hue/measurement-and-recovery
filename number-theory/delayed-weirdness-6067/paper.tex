@@ -1,0 +1,116 @@
+\documentclass[10pt]{article}
+\usepackage{amsmath,amsthm}
+\usepackage[letterpaper,margin=1.05in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Arbitrarily delayed loss of weirdness at a fixed prime},pdfauthor={Gregory Fairweather}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\pr}{\mathop{\rm proper}}
+\title{Arbitrarily delayed loss of weirdness\\at a fixed prime}
+\author{Gregory Fairweather\\[2pt]\small Regis University}
+\date{16 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+A weird number may remain weird through many multiplications by the same prime and then cease to be weird. We prove that the finite waiting times are unbounded even when the prime is fixed at \(6067\). The construction pairs a family that always misses a divisor representation by one with a multiplier whose proper divisors initially contribute too little to close the gap. A sum of powers eventually closes it exactly. We give a Lean formalization and a separate example whose first failure occurs at exponent \(100\).
+\end{abstract}
+
+Write \(\sigma(n)\) for the sum of all positive divisors of \(n\). A positive integer is \emph{abundant} if \(\sigma(n)>2n\), \emph{pseudoperfect} if it is the sum of some distinct proper positive divisors, and \emph{weird} if it is abundant but not pseudoperfect. Both abundance and pseudoperfection pass to positive multiples by scaling divisors. Thus a sequence \(m,mr,mr^2,\ldots\) starting at a weird number can lose weirdness only once.
+
+\begin{theorem}\label{main}
+Set \(r=6067\). For every integer \(K\ge0\) there are a weird integer \(m\) coprime to \(r\) and a finite integer \(k>K\) such that
+\[
+ mr^i\mbox{\normalfont\ is weird for }0\le i<k,\qquad
+ mr^i\mbox{\normalfont\ is pseudoperfect for }i\ge k.
+\]
+\end{theorem}
+
+The base \(m\) varies. The theorem rules out a uniform stopping rule based solely on a run of successful tests, even for this one prime. It leaves open what happens under a requirement that the starting number be primitive.
+
+\section*{1. A family that always misses by one}
+Let \(b=4030=2\cdot5\cdot13\cdot31\). Its positive divisors are
+\[
+ 1,2,5,10,13,26,31,62,65,130,155,310,403,806,2015,4030.
+\]
+Their sum is \(8064\). The proper divisors sum to \(4034\). A representation of \(4030\) would leave a complement of sum \(4\), impossible since \(1+2<4<5\). Omitting \(5\) alone gives \(4029\).
+
+The prime \(r\) exceeds half of \(8064\). To reach \(6067\) one must use \(4030\) and then \(2015\), since the remaining smaller divisors sum to \(2019<2037\). The remaining \(22\) is unavailable. Without \(13\) the eligible terms sum to \(18\). With \(13\) one needs \(9\), yet \(1+2+5=8\). In contrast,
+\[
+ r-1=4030+2015+13+5+2+1.
+\]
+\newpage
+
+Put \(B_i=br^i\). In any representation of \(B_{i+1}\) the terms not divisible by \(r\) would sum to a multiple of \(r\). They are divisors of \(b\), so the preceding calculation forces their sum to be zero. Dividing by \(r\) would represent \(B_i\). Descent proves that every \(B_i\) is weird. On the other hand, using the two sets just exhibited gives
+\begin{equation}\label{near}
+ B_i-1=(b-1)r^i+(r-1)\sum_{a=0}^{i-1}r^a.
+\end{equation}
+This is a sum of distinct proper divisors of \(B_i\). The highest layer uses only proper divisors of \(b\). Different layers have different exponents of \(r\), so none overlap.
+
+\section*{2. Keeping the extra divisors small}
+The following sufficient condition is the unit-gap form of the multiplier argument of Benkoski and Erd\H{o}s \cite[p.~622]{BE}.
+
+\begin{lemma}\label{preserve}
+If \(B\) is weird, \(P\ge1\) is coprime to \(B\), and \(\sigma(B)(\sigma(P)-P)<P\), then \(BP\) is weird.
+\end{lemma}
+\begin{proof}
+In a proposed representation of \(BP\), the terms divisible by \(P\) would sum to at most \(P(B-1)\), since equality with \(PB\) would represent \(B\) after division. All remaining divisors together sum to \(\sigma(BP)-P\sigma(B)<P\) by multiplicativity. The total falls short, and abundance persists.
+\end{proof}
+
+Fix \(K\) and put \(S=\sigma(B_K)\). Choose a prime \(\ell>\max\{K+1,b,r,r^{S+1}\}\) and put
+\begin{equation}\label{repunit}
+ P=1+r+\cdots+r^{\ell-1},\qquad G=\sigma(P)-P.
+\end{equation}
+Every prime \(q\mid P\) exceeds \(\ell\). Indeed \(q\not\mid r\), and \(r\equiv1\pmod q\) would imply \(q\mid\ell\), hence \(q=\ell>r\), impossible. Otherwise \(r\) has order \(\ell\) modulo \(q\), so \(\ell\mid q-1\). This also proves \(\gcd(P,B_i)=1\) for all \(i\).
+
+Let \(h\) count the distinct prime divisors of \(P\). Then
+\[
+ r^{(S+1)h}\le\prod_{\substack{q\mid P\\q\ {\rm prime}}}q\le P<r^\ell,
+ \qquad (S+1)h<\ell.
+\]
+For each proper divisor \(d\mid P\), sum \(dq\) over the primes \(q\mid P/d\). This sum is at least \(\ell d\). For fixed \(q\), all terms \(dq\) are distinct divisors of \(P\). Summing first by \(d\) and then by \(q\) gives
+\[
+ \ell G\le h\sigma(P),\qquad (S+1)G<\sigma(P)=P+G,\qquad SG<P.
+\]
+Thus no primality assumption on \(P\) is needed.
+
+\section*{3. Closing the gap}
+Set \(m=bP\). For \(i\le K\), divisibility \(B_i\mid B_K\) gives \(\sigma(B_i)\le S\). Lemma~\ref{preserve} now makes every \(mr^i\) weird through exponent \(K\).
+
+At \(j=\ell-1\), multiply the representation in \eqref{near} by \(P\). It leaves exactly \(P\) to supply. Use \(1,r,\ldots,r^j\) from \eqref{repunit}. Each divides \(B_jP\) properly and none is divisible by \(P>1\), so the two sets are disjoint. This represents \(B_jP\). Take the least such exponent \(k\). It exceeds \(K\), and scaling the representation gives every later exponent. This proves Theorem~\ref{main}. \hfill\qedsymbol
+
+\newpage
+\section*{4. An explicit first failure at exponent 100}
+The existence proof gives a large upper bound for the first failure. For a specific example, use a different multiplier
+\[
+ R=6067^{100},\qquad Q=366R+1,\qquad m=4030Q.
+\]
+The supplementary integer checker verifies two congruence conditions,
+\begin{equation}\label{pock}
+ 2^{Q-1}\equiv1\pmod Q,\qquad \gcd\bigl(2^{(Q-1)/6067}-1,Q\bigr)=1 .
+\end{equation}
+Here is the primality argument \cite{P}. For each prime \(q\mid Q\), the order of \(2\) modulo \(q\) divides \(Q-1=366r^{100}\) but does not divide \((Q-1)/r\). Hence \(r^{100}\mid q-1\). As \(R^2>Q\), each prime factor exceeds \(\sqrt Q\), proving that \(Q\) is prime.
+
+Since \(Q>b,r\) and \(\sigma(Q)-Q=1\), Lemma~\ref{preserve} applies at every \(i<100\) by
+\[
+ \sigma(B_i)\le \sigma(B_{99})=8064\,\frac{R-1}{6066}<Q.
+\]
+At \(i=100\) multiply the representation in \eqref{near} by \(Q\) and add
+\[
+ Q=1+(2+10+13+31+310)R.
+\]
+These six new terms are distinct divisors of \(B_{100}\), so none is divisible by \(Q\). This gives precisely \(14+6\cdot100+6=620\) distinct proper divisors summing to \(m r^{100}\). The first failure is therefore exactly \(100\).
+
+\section*{5. Scope and verification}
+The base in the general proof is divisible by the smaller weird number \(4030\). The argument gives arbitrarily long finite waits. It does not prescribe every possible first failing exponent, solve the odd weird number problem, or assert priority.
+
+The accompanying Lean 4.36.0 project proves Theorem~\ref{main} as \texttt{Delayed.unbounded\_first\_failure}, using Mathlib's definitions. The more general \texttt{Delayed.arbitrary\_delay} isolates the sufficient properties of the starting family. All five modules in the main proof passed kernel replay. The example for 70 is checked separately. A separate checker accepted the exported dependency closure of the main theorem. The only reported axioms are \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. The example in Section~4 is independent of that theorem. The script \texttt{delay\_certificate.py} checks \eqref{pock}, the divisor witnesses and the inequalities by exact integer arithmetic.
+
+\paragraph{Motivation and assistance.}
+Aquinas's discussion of how deliberation ends \cite{A} suggested asking when a finite search can safely stop. The mathematical argument depends only on the stated arithmetic. AI assisted with discovery, formalization and editing.
+
+\begin{thebibliography}{9}
+\bibitem{BE} S.~J. Benkoski and P.~Erd\H{o}s, \href{https://www.renyi.hu/~p_erdos/1974-24.pdf}{On weird and pseudoperfect numbers}, \emph{Mathematics of Computation} \textbf{28} (1974), 617--623. See the lemma on p.~622.
+\bibitem{P} H.~C. Pocklington, \href{https://johnbcosgrave.ie/download/3rd_year/Pocklington_1914/1914_PAP1.html}{The determination of the prime or composite nature of large numbers by Fermat's theorem}, \emph{Proceedings of the Cambridge Philosophical Society} \textbf{18} (1914--1916), 29--30.
+\bibitem{A} Thomas Aquinas, \emph{Summa Theologiae}, \href{https://www.newadvent.org/summa/2014.htm\#article6}{I--II, q.~14, a.~6}. English translation by the Fathers of the English Dominican Province.
+\end{thebibliography}
+\end{document}

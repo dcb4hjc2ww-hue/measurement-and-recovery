@@ -1,0 +1,9 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+DelayedFailure SHA-256 e939180b98bf58dad08a7a86c9e4b6be2c81afc6f854a807c3d602bc9ea381d8
+'Delayed.persist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Delayed.firstFailure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Delayed.arbitrary_delay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Delayed.unbounded_first_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DelayedFailure
+Kernel replay passed.

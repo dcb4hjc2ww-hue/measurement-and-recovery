@@ -1,0 +1,8 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+DelayedArithmetic SHA-256 1dad0e8be4d2ca0ac7d85696024391671ceb13a0f29ea19e6502d6a9cf56a6b2
+'Delayed.big_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Delayed.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Delayed.light' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DelayedArithmetic
+Kernel replay passed.

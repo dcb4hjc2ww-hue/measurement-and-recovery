@@ -1,0 +1,696 @@
+{
+  "rows": [
+    {
+      "k": 7,
+      "N": 1,
+      "upper_gap_cost": 966,
+      "lower_harmonic_times_x": 255,
+      "sufficient": false
+    },
+    {
+      "k": 7,
+      "N": 8,
+      "upper_gap_cost": 2202,
+      "lower_harmonic_times_x": 690,
+      "sufficient": false
+    },
+    {
+      "k": 7,
+      "N": 15,
+      "upper_gap_cost": 2922,
+      "lower_harmonic_times_x": 841,
+      "sufficient": false
+    },
+    {
+      "k": 8,
+      "N": 1,
+      "upper_gap_cost": 1274,
+      "lower_harmonic_times_x": 511,
+      "sufficient": false
+    },
+    {
+      "k": 8,
+      "N": 8,
+      "upper_gap_cost": 3846,
+      "lower_harmonic_times_x": 1386,
+      "sufficient": false
+    },
+    {
+      "k": 8,
+      "N": 22,
+      "upper_gap_cost": 6124,
+      "lower_harmonic_times_x": 1877,
+      "sufficient": false
+    },
+    {
+      "k": 9,
+      "N": 1,
+      "upper_gap_cost": 2022,
+      "lower_harmonic_times_x": 1023,
+      "sufficient": false
+    },
+    {
+      "k": 9,
+      "N": 8,
+      "upper_gap_cost": 6118,
+      "lower_harmonic_times_x": 2777,
+      "sufficient": false
+    },
+    {
+      "k": 9,
+      "N": 31,
+      "upper_gap_cost": 12420,
+      "lower_harmonic_times_x": 4106,
+      "sufficient": false
+    },
+    {
+      "k": 10,
+      "N": 1,
+      "upper_gap_cost": 3654,
+      "lower_harmonic_times_x": 2047,
+      "sufficient": false
+    },
+    {
+      "k": 10,
+      "N": 8,
+      "upper_gap_cost": 9858,
+      "lower_harmonic_times_x": 5560,
+      "sufficient": false
+    },
+    {
+      "k": 10,
+      "N": 45,
+      "upper_gap_cost": 22844,
+      "lower_harmonic_times_x": 8975,
+      "sufficient": false
+    },
+    {
+      "k": 10,
+      "N": 64,
+      "upper_gap_cost": 27538,
+      "lower_harmonic_times_x": 9679,
+      "sufficient": false
+    },
+    {
+      "k": 11,
+      "N": 1,
+      "upper_gap_cost": 4890,
+      "lower_harmonic_times_x": 4095,
+      "sufficient": false
+    },
+    {
+      "k": 11,
+      "N": 8,
+      "upper_gap_cost": 15220,
+      "lower_harmonic_times_x": 11127,
+      "sufficient": false
+    },
+    {
+      "k": 11,
+      "N": 63,
+      "upper_gap_cost": 41530,
+      "lower_harmonic_times_x": 19338,
+      "sufficient": false
+    },
+    {
+      "k": 11,
+      "N": 64,
+      "upper_gap_cost": 41878,
+      "lower_harmonic_times_x": 19401,
+      "sufficient": false
+    },
+    {
+      "k": 12,
+      "N": 1,
+      "upper_gap_cost": 9850,
+      "lower_harmonic_times_x": 8191,
+      "sufficient": false
+    },
+    {
+      "k": 12,
+      "N": 8,
+      "upper_gap_cost": 25358,
+      "lower_harmonic_times_x": 22259,
+      "sufficient": false
+    },
+    {
+      "k": 12,
+      "N": 64,
+      "upper_gap_cost": 63668,
+      "lower_harmonic_times_x": 38832,
+      "sufficient": false
+    },
+    {
+      "k": 12,
+      "N": 90,
+      "upper_gap_cost": 78634,
+      "lower_harmonic_times_x": 41597,
+      "sufficient": false
+    },
+    {
+      "k": 13,
+      "N": 1,
+      "upper_gap_cost": 12402,
+      "lower_harmonic_times_x": 16383,
+      "sufficient": false
+    },
+    {
+      "k": 13,
+      "N": 8,
+      "upper_gap_cost": 35516,
+      "lower_harmonic_times_x": 44523,
+      "sufficient": false
+    },
+    {
+      "k": 13,
+      "N": 64,
+      "upper_gap_cost": 108386,
+      "lower_harmonic_times_x": 77694,
+      "sufficient": false
+    },
+    {
+      "k": 13,
+      "N": 127,
+      "upper_gap_cost": 144418,
+      "lower_harmonic_times_x": 88833,
+      "sufficient": false
+    },
+    {
+      "k": 14,
+      "N": 1,
+      "upper_gap_cost": 16734,
+      "lower_harmonic_times_x": 32767,
+      "sufficient": false
+    },
+    {
+      "k": 14,
+      "N": 8,
+      "upper_gap_cost": 53014,
+      "lower_harmonic_times_x": 89053,
+      "sufficient": false
+    },
+    {
+      "k": 14,
+      "N": 64,
+      "upper_gap_cost": 151668,
+      "lower_harmonic_times_x": 155414,
+      "sufficient": false
+    },
+    {
+      "k": 14,
+      "N": 181,
+      "upper_gap_cost": 257174,
+      "lower_harmonic_times_x": 189265,
+      "sufficient": false
+    },
+    {
+      "k": 15,
+      "N": 1,
+      "upper_gap_cost": 30446,
+      "lower_harmonic_times_x": 65535,
+      "sufficient": false
+    },
+    {
+      "k": 15,
+      "N": 8,
+      "upper_gap_cost": 81924,
+      "lower_harmonic_times_x": 178112,
+      "sufficient": false
+    },
+    {
+      "k": 15,
+      "N": 64,
+      "upper_gap_cost": 232118,
+      "lower_harmonic_times_x": 310862,
+      "sufficient": false
+    },
+    {
+      "k": 15,
+      "N": 255,
+      "upper_gap_cost": 463406,
+      "lower_harmonic_times_x": 400991,
+      "sufficient": false
+    },
+    {
+      "k": 16,
+      "N": 1,
+      "upper_gap_cost": 43924,
+      "lower_harmonic_times_x": 131071,
+      "sufficient": false
+    },
+    {
+      "k": 16,
+      "N": 8,
+      "upper_gap_cost": 125794,
+      "lower_harmonic_times_x": 356229,
+      "sufficient": false
+    },
+    {
+      "k": 16,
+      "N": 64,
+      "upper_gap_cost": 350140,
+      "lower_harmonic_times_x": 621755,
+      "sufficient": false
+    },
+    {
+      "k": 16,
+      "N": 362,
+      "upper_gap_cost": 839260,
+      "lower_harmonic_times_x": 847894,
+      "sufficient": false
+    },
+    {
+      "k": 17,
+      "N": 1,
+      "upper_gap_cost": 70426,
+      "lower_harmonic_times_x": 262143,
+      "sufficient": false
+    },
+    {
+      "k": 17,
+      "N": 8,
+      "upper_gap_cost": 191716,
+      "lower_harmonic_times_x": 712464,
+      "sufficient": false
+    },
+    {
+      "k": 17,
+      "N": 64,
+      "upper_gap_cost": 542558,
+      "lower_harmonic_times_x": 1243551,
+      "sufficient": false
+    },
+    {
+      "k": 17,
+      "N": 511,
+      "upper_gap_cost": 1518222,
+      "lower_harmonic_times_x": 1786154,
+      "sufficient": false
+    },
+    {
+      "k": 18,
+      "N": 1,
+      "upper_gap_cost": 106268,
+      "lower_harmonic_times_x": 524287,
+      "sufficient": false
+    },
+    {
+      "k": 18,
+      "N": 8,
+      "upper_gap_cost": 307894,
+      "lower_harmonic_times_x": 1424934,
+      "sufficient": false
+    },
+    {
+      "k": 18,
+      "N": 64,
+      "upper_gap_cost": 828766,
+      "lower_harmonic_times_x": 2487134,
+      "sufficient": false
+    },
+    {
+      "k": 18,
+      "N": 724,
+      "upper_gap_cost": 2712676,
+      "lower_harmonic_times_x": 3754968,
+      "sufficient": false
+    },
+    {
+      "k": 19,
+      "N": 1,
+      "upper_gap_cost": 140942,
+      "lower_harmonic_times_x": 1048575,
+      "sufficient": false
+    },
+    {
+      "k": 19,
+      "N": 8,
+      "upper_gap_cost": 400260,
+      "lower_harmonic_times_x": 2849874,
+      "sufficient": false
+    },
+    {
+      "k": 19,
+      "N": 64,
+      "upper_gap_cost": 1180346,
+      "lower_harmonic_times_x": 4974301,
+      "sufficient": false
+    },
+    {
+      "k": 19,
+      "N": 1023,
+      "upper_gap_cost": 4756998,
+      "lower_harmonic_times_x": 7872425,
+      "sufficient": false
+    },
+    {
+      "k": 20,
+      "N": 1,
+      "upper_gap_cost": 223052,
+      "lower_harmonic_times_x": 2097151,
+      "sufficient": false
+    },
+    {
+      "k": 20,
+      "N": 8,
+      "upper_gap_cost": 608402,
+      "lower_harmonic_times_x": 5699754,
+      "sufficient": false
+    },
+    {
+      "k": 20,
+      "N": 64,
+      "upper_gap_cost": 1754182,
+      "lower_harmonic_times_x": 9948630,
+      "sufficient": false
+    },
+    {
+      "k": 20,
+      "N": 1448,
+      "upper_gap_cost": 8492412,
+      "lower_harmonic_times_x": 16473479,
+      "sufficient": false
+    },
+    {
+      "k": 21,
+      "N": 1,
+      "upper_gap_cost": 321266,
+      "lower_harmonic_times_x": 4194303,
+      "sufficient": false
+    },
+    {
+      "k": 21,
+      "N": 8,
+      "upper_gap_cost": 942730,
+      "lower_harmonic_times_x": 11399513,
+      "sufficient": false
+    },
+    {
+      "k": 21,
+      "N": 64,
+      "upper_gap_cost": 2686954,
+      "lower_harmonic_times_x": 19897290,
+      "sufficient": false
+    },
+    {
+      "k": 21,
+      "N": 2047,
+      "upper_gap_cost": 15084762,
+      "lower_harmonic_times_x": 34398984,
+      "sufficient": false
+    },
+    {
+      "k": 22,
+      "N": 1,
+      "upper_gap_cost": 499012,
+      "lower_harmonic_times_x": 8388607,
+      "sufficient": false
+    },
+    {
+      "k": 22,
+      "N": 8,
+      "upper_gap_cost": 1395798,
+      "lower_harmonic_times_x": 22799032,
+      "sufficient": false
+    },
+    {
+      "k": 22,
+      "N": 64,
+      "upper_gap_cost": 3920522,
+      "lower_harmonic_times_x": 39794609,
+      "sufficient": false
+    },
+    {
+      "k": 22,
+      "N": 2896,
+      "upper_gap_cost": 26584692,
+      "lower_harmonic_times_x": 71708405,
+      "sufficient": false
+    },
+    {
+      "k": 23,
+      "N": 1,
+      "upper_gap_cost": 708598,
+      "lower_harmonic_times_x": 16777215,
+      "sufficient": false
+    },
+    {
+      "k": 23,
+      "N": 8,
+      "upper_gap_cost": 2069662,
+      "lower_harmonic_times_x": 45598071,
+      "sufficient": false
+    },
+    {
+      "k": 23,
+      "N": 64,
+      "upper_gap_cost": 5895618,
+      "lower_harmonic_times_x": 79589255,
+      "sufficient": false
+    },
+    {
+      "k": 23,
+      "N": 4095,
+      "upper_gap_cost": 46765642,
+      "lower_harmonic_times_x": 149229037,
+      "sufficient": false
+    },
+    {
+      "k": 24,
+      "N": 1,
+      "upper_gap_cost": 1065622,
+      "lower_harmonic_times_x": 33554431,
+      "sufficient": false
+    },
+    {
+      "k": 24,
+      "N": 8,
+      "upper_gap_cost": 3048482,
+      "lower_harmonic_times_x": 91196147,
+      "sufficient": false
+    },
+    {
+      "k": 24,
+      "N": 64,
+      "upper_gap_cost": 8664532,
+      "lower_harmonic_times_x": 159178536,
+      "sufficient": false
+    },
+    {
+      "k": 24,
+      "N": 5792,
+      "upper_gap_cost": 82428966,
+      "lower_harmonic_times_x": 310091668,
+      "sufficient": false
+    },
+    {
+      "k": 25,
+      "N": 1,
+      "upper_gap_cost": 1548710,
+      "lower_harmonic_times_x": 67108863,
+      "sufficient": false
+    },
+    {
+      "k": 25,
+      "N": 8,
+      "upper_gap_cost": 4518214,
+      "lower_harmonic_times_x": 182392299,
+      "sufficient": false
+    },
+    {
+      "k": 25,
+      "N": 64,
+      "upper_gap_cost": 12897250,
+      "lower_harmonic_times_x": 318357101,
+      "sufficient": false
+    },
+    {
+      "k": 25,
+      "N": 8191,
+      "upper_gap_cost": 144934182,
+      "lower_harmonic_times_x": 643440355,
+      "sufficient": false
+    },
+    {
+      "k": 26,
+      "N": 1,
+      "upper_gap_cost": 2277318,
+      "lower_harmonic_times_x": 134217727,
+      "sufficient": false
+    },
+    {
+      "k": 26,
+      "N": 8,
+      "upper_gap_cost": 6586326,
+      "lower_harmonic_times_x": 364784605,
+      "sufficient": false
+    },
+    {
+      "k": 26,
+      "N": 64,
+      "upper_gap_cost": 18637254,
+      "lower_harmonic_times_x": 636714226,
+      "sufficient": false
+    },
+    {
+      "k": 26,
+      "N": 11585,
+      "upper_gap_cost": 253456166,
+      "lower_harmonic_times_x": 1333410526,
+      "sufficient": false
+    },
+    {
+      "k": 27,
+      "N": 1,
+      "upper_gap_cost": 3460314,
+      "lower_harmonic_times_x": 268435455,
+      "sufficient": false
+    },
+    {
+      "k": 27,
+      "N": 8,
+      "upper_gap_cost": 9872868,
+      "lower_harmonic_times_x": 729569216,
+      "sufficient": false
+    },
+    {
+      "k": 27,
+      "N": 64,
+      "upper_gap_cost": 27674966,
+      "lower_harmonic_times_x": 1273428483,
+      "sufficient": false
+    },
+    {
+      "k": 27,
+      "N": 16383,
+      "upper_gap_cost": 442886470,
+      "lower_harmonic_times_x": 2759842781,
+      "sufficient": false
+    },
+    {
+      "k": 28,
+      "N": 1,
+      "upper_gap_cost": 5015338,
+      "lower_harmonic_times_x": 536870911,
+      "sufficient": false
+    },
+    {
+      "k": 28,
+      "N": 8,
+      "upper_gap_cost": 14396030,
+      "lower_harmonic_times_x": 1459138437,
+      "sufficient": false
+    },
+    {
+      "k": 28,
+      "N": 64,
+      "upper_gap_cost": 40595746,
+      "lower_harmonic_times_x": 2546856998,
+      "sufficient": false
+    },
+    {
+      "k": 28,
+      "N": 23170,
+      "upper_gap_cost": 773335162,
+      "lower_harmonic_times_x": 5705772488,
+      "sufficient": false
+    },
+    {
+      "k": 29,
+      "N": 1,
+      "upper_gap_cost": 7304338,
+      "lower_harmonic_times_x": 1073741823,
+      "sufficient": false
+    },
+    {
+      "k": 29,
+      "N": 8,
+      "upper_gap_cost": 20965882,
+      "lower_harmonic_times_x": 2918276880,
+      "sufficient": false
+    },
+    {
+      "k": 29,
+      "N": 64,
+      "upper_gap_cost": 59118578,
+      "lower_harmonic_times_x": 5093714038,
+      "sufficient": false
+    },
+    {
+      "k": 29,
+      "N": 32767,
+      "upper_gap_cost": 1349224722,
+      "lower_harmonic_times_x": 11783664791,
+      "sufficient": false
+    },
+    {
+      "k": 30,
+      "N": 1,
+      "upper_gap_cost": 11039788,
+      "lower_harmonic_times_x": 2147483647,
+      "sufficient": false
+    },
+    {
+      "k": 30,
+      "N": 8,
+      "upper_gap_cost": 31216978,
+      "lower_harmonic_times_x": 5836553766,
+      "sufficient": false
+    },
+    {
+      "k": 30,
+      "N": 64,
+      "upper_gap_cost": 87904396,
+      "lower_harmonic_times_x": 10187428111,
+      "sufficient": false
+    },
+    {
+      "k": 30,
+      "N": 46340,
+      "upper_gap_cost": 2350946020,
+      "lower_harmonic_times_x": 24311611993,
+      "sufficient": false
+    },
+    {
+      "k": 31,
+      "N": 1,
+      "upper_gap_cost": 15976782,
+      "lower_harmonic_times_x": 4294967295,
+      "sufficient": true
+    },
+    {
+      "k": 31,
+      "N": 8,
+      "upper_gap_cost": 45215462,
+      "lower_harmonic_times_x": 11673107538,
+      "sufficient": true
+    },
+    {
+      "k": 31,
+      "N": 64,
+      "upper_gap_cost": 127898294,
+      "lower_harmonic_times_x": 20374856255,
+      "sufficient": false
+    },
+    {
+      "k": 31,
+      "N": 65535,
+      "upper_gap_cost": 4088412866,
+      "lower_harmonic_times_x": 50111768570,
+      "sufficient": false
+    }
+  ],
+  "direct": [
+    {
+      "k": 31,
+      "t": 1,
+      "left_primes": 442,
+      "right_primes": 481,
+      "pairs": 212602,
+      "first": [
+        8589821087,
+        8590027279
+      ]
+    }
+  ]
+}

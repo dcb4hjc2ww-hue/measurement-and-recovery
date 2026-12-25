@@ -1,0 +1,8 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+DelayedWitness SHA-256 65d1a7f8183fefd1981a01aa16c3155995fa761884f8e80336c1e5cf75997886
+'Delayed.near_tower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Delayed.fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Delayed.hit_repunit' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DelayedWitness
+Kernel replay passed.
