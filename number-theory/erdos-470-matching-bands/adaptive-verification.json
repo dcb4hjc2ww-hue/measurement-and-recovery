@@ -1,0 +1,102 @@
+{
+  "status": "pass",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "theorem_axioms": {
+    "PrimeBands.matched": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PrimeBands.separator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PrimeBands.secant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PrimeBands.two_sides": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PrimeBands.cost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PrimeBands.local_cost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PrimeBands.packing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PrimeBands.gap_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PrimeBands.test63": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PrimeBands.equal_offsets": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PrimeBands.test127": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PrimeBands.infinite_of_ordered": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PrimeBands.gap_coverage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "dependencies": {
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+    "LeanSearchClient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+    "importGraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+    "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+    "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+    "Qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+    "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+    "Cli": "6130a47896ce867c6a4a55373441e59e565bad0f"
+  },
+  "modules": [
+    "Solution",
+    "Bands",
+    "Adaptive"
+  ],
+  "stages": {
+    "build-Solution": 0,
+    "build-Bands": 0,
+    "build-Adaptive": 0,
+    "kernel-Solution": 0,
+    "kernel-Bands": 0,
+    "kernel-Adaptive": 0,
+    "axioms": 0
+  },
+  "source_hashes": {
+    "Solution.lean": "7443ccbc15c88cdb695059f0f1f90b1e4014966cc2265d630ad7ea9f3bb66e7c",
+    "Bands.lean": "a2afe9e7d8dfbef9a4daead359f2a35007897bbde702a75a4e81938b253860a1",
+    "Adaptive.lean": "b68117d5e2654e1e6ff49bc3ab1cd2654027f6d7c8f115fd064985b9fd5f2e6d"
+  },
+  "scope": "All three Lean modules built from source and replayed by leanchecker in a verification project with the listed dependency revisions. The finite budget lemmas require a gap-capacity assignment. The geometric construction, asymptotics and sharpness example are written mathematics. Infinitude still requires unbounded witnesses along this route."
+}
