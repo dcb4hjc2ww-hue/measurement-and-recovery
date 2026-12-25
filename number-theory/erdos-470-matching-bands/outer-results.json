@@ -1,0 +1,553 @@
+{
+  "totals": {
+    "labels": 19750,
+    "outer_eligible": 19738,
+    "ordered": 11818,
+    "outer": 6045,
+    "added": 1543,
+    "union": 13361,
+    "pairs": 27115,
+    "nearest": 14785,
+    "extra": 1458,
+    "combined": 14819
+  },
+  "rows": [
+    {
+      "m": 5,
+      "labels": 5,
+      "outer_eligible": 1,
+      "ordered": 0,
+      "outer": 0,
+      "added": 0,
+      "union": 0,
+      "pairs": 0,
+      "nearest": 0,
+      "extra": 0,
+      "combined": 0,
+      "by_strip": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_added": null
+    },
+    {
+      "m": 6,
+      "labels": 7,
+      "outer_eligible": 3,
+      "ordered": 1,
+      "outer": 0,
+      "added": 0,
+      "union": 1,
+      "pairs": 0,
+      "nearest": 1,
+      "extra": 0,
+      "combined": 1,
+      "by_strip": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_added": null
+    },
+    {
+      "m": 7,
+      "labels": 11,
+      "outer_eligible": 7,
+      "ordered": 1,
+      "outer": 0,
+      "added": 0,
+      "union": 1,
+      "pairs": 0,
+      "nearest": 1,
+      "extra": 0,
+      "combined": 1,
+      "by_strip": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_added": null
+    },
+    {
+      "m": 8,
+      "labels": 15,
+      "outer_eligible": 15,
+      "ordered": 0,
+      "outer": 1,
+      "added": 1,
+      "union": 1,
+      "pairs": 1,
+      "nearest": 1,
+      "extra": 0,
+      "combined": 1,
+      "by_strip": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_added": [
+        9,
+        1,
+        449,
+        587
+      ]
+    },
+    {
+      "m": 9,
+      "labels": 22,
+      "outer_eligible": 22,
+      "ordered": 4,
+      "outer": 0,
+      "added": 0,
+      "union": 4,
+      "pairs": 0,
+      "nearest": 5,
+      "extra": 1,
+      "combined": 5,
+      "by_strip": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_added": null
+    },
+    {
+      "m": 10,
+      "labels": 31,
+      "outer_eligible": 31,
+      "ordered": 4,
+      "outer": 0,
+      "added": 0,
+      "union": 4,
+      "pairs": 0,
+      "nearest": 5,
+      "extra": 1,
+      "combined": 5,
+      "by_strip": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_added": null
+    },
+    {
+      "m": 11,
+      "labels": 45,
+      "outer_eligible": 45,
+      "ordered": 8,
+      "outer": 0,
+      "added": 0,
+      "union": 8,
+      "pairs": 0,
+      "nearest": 11,
+      "extra": 3,
+      "combined": 11,
+      "by_strip": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_added": null
+    },
+    {
+      "m": 12,
+      "labels": 63,
+      "outer_eligible": 63,
+      "ordered": 13,
+      "outer": 1,
+      "added": 1,
+      "union": 14,
+      "pairs": 1,
+      "nearest": 15,
+      "extra": 1,
+      "combined": 15,
+      "by_strip": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_added": [
+        29,
+        1,
+        7727,
+        8707
+      ]
+    },
+    {
+      "m": 13,
+      "labels": 90,
+      "outer_eligible": 90,
+      "ordered": 17,
+      "outer": 3,
+      "added": 2,
+      "union": 19,
+      "pairs": 3,
+      "nearest": 25,
+      "extra": 6,
+      "combined": 25,
+      "by_strip": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_added": [
+        3,
+        1,
+        16141,
+        16603
+      ]
+    },
+    {
+      "m": 14,
+      "labels": 127,
+      "outer_eligible": 127,
+      "ordered": 33,
+      "outer": 10,
+      "added": 4,
+      "union": 37,
+      "pairs": 11,
+      "nearest": 46,
+      "extra": 9,
+      "combined": 46,
+      "by_strip": [
+        9,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_added": [
+        9,
+        1,
+        32213,
+        33317
+      ]
+    },
+    {
+      "m": 15,
+      "labels": 181,
+      "outer_eligible": 181,
+      "ordered": 46,
+      "outer": 13,
+      "added": 10,
+      "union": 56,
+      "pairs": 17,
+      "nearest": 66,
+      "extra": 10,
+      "combined": 66,
+      "by_strip": [
+        11,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_added": [
+        5,
+        1,
+        64937,
+        66103
+      ]
+    },
+    {
+      "m": 16,
+      "labels": 255,
+      "outer_eligible": 255,
+      "ordered": 69,
+      "outer": 24,
+      "added": 15,
+      "union": 84,
+      "pairs": 35,
+      "nearest": 109,
+      "extra": 25,
+      "combined": 109,
+      "by_strip": [
+        22,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_added": [
+        38,
+        1,
+        128861,
+        133337
+      ]
+    },
+    {
+      "m": 17,
+      "labels": 362,
+      "outer_eligible": 362,
+      "ordered": 110,
+      "outer": 39,
+      "added": 14,
+      "union": 124,
+      "pairs": 72,
+      "nearest": 151,
+      "extra": 27,
+      "combined": 151,
+      "by_strip": [
+        37,
+        3,
+        0,
+        1,
+        0,
+        0
+      ],
+      "first_added": [
+        9,
+        1,
+        260569,
+        263677
+      ]
+    },
+    {
+      "m": 18,
+      "labels": 511,
+      "outer_eligible": 511,
+      "ordered": 154,
+      "outer": 66,
+      "added": 36,
+      "union": 190,
+      "pairs": 123,
+      "nearest": 234,
+      "extra": 44,
+      "combined": 234,
+      "by_strip": [
+        57,
+        12,
+        2,
+        0,
+        0,
+        0
+      ],
+      "first_added": [
+        14,
+        1,
+        521533,
+        526997
+      ]
+    },
+    {
+      "m": 19,
+      "labels": 724,
+      "outer_eligible": 724,
+      "ordered": 286,
+      "outer": 109,
+      "added": 35,
+      "union": 321,
+      "pairs": 268,
+      "nearest": 394,
+      "extra": 74,
+      "combined": 395,
+      "by_strip": [
+        100,
+        16,
+        1,
+        0,
+        0,
+        0
+      ],
+      "first_added": [
+        67,
+        1,
+        1040219,
+        1057013
+      ]
+    },
+    {
+      "m": 20,
+      "labels": 1023,
+      "outer_eligible": 1023,
+      "ordered": 448,
+      "outer": 187,
+      "added": 80,
+      "union": 528,
+      "pairs": 457,
+      "nearest": 619,
+      "extra": 94,
+      "combined": 622,
+      "by_strip": [
+        169,
+        26,
+        7,
+        0,
+        0,
+        0
+      ],
+      "first_added": [
+        43,
+        1,
+        2087627,
+        2106673
+      ]
+    },
+    {
+      "m": 21,
+      "labels": 1448,
+      "outer_eligible": 1448,
+      "ordered": 706,
+      "outer": 356,
+      "added": 125,
+      "union": 831,
+      "pairs": 1122,
+      "nearest": 963,
+      "extra": 132,
+      "combined": 963,
+      "by_strip": [
+        324,
+        64,
+        8,
+        1,
+        0,
+        0
+      ],
+      "first_added": [
+        130,
+        1,
+        4171031,
+        4217771
+      ]
+    },
+    {
+      "m": 22,
+      "labels": 2047,
+      "outer_eligible": 2047,
+      "ordered": 1125,
+      "outer": 533,
+      "added": 170,
+      "union": 1295,
+      "pairs": 1777,
+      "nearest": 1466,
+      "extra": 176,
+      "combined": 1471,
+      "by_strip": [
+        479,
+        97,
+        14,
+        2,
+        0,
+        0
+      ],
+      "first_added": [
+        136,
+        1,
+        8354887,
+        8422501
+      ]
+    },
+    {
+      "m": 23,
+      "labels": 2896,
+      "outer_eligible": 2896,
+      "ordered": 1788,
+      "outer": 875,
+      "added": 244,
+      "union": 2032,
+      "pairs": 3573,
+      "nearest": 2249,
+      "extra": 219,
+      "combined": 2251,
+      "by_strip": [
+        782,
+        191,
+        31,
+        7,
+        0,
+        0
+      ],
+      "first_added": [
+        171,
+        3,
+        16723709,
+        16830911
+      ]
+    },
+    {
+      "m": 24,
+      "labels": 4095,
+      "outer_eligible": 4095,
+      "ordered": 2763,
+      "outer": 1502,
+      "added": 333,
+      "union": 3096,
+      "pairs": 6827,
+      "nearest": 3381,
+      "extra": 297,
+      "combined": 3393,
+      "by_strip": [
+        1343,
+        317,
+        60,
+        8,
+        3,
+        1
+      ],
+      "first_added": [
+        243,
+        1,
+        33464257,
+        33644957
+      ]
+    },
+    {
+      "m": 25,
+      "labels": 5792,
+      "outer_eligible": 5792,
+      "ordered": 4242,
+      "outer": 2326,
+      "added": 473,
+      "union": 4715,
+      "pairs": 12828,
+      "nearest": 5043,
+      "extra": 339,
+      "combined": 5054,
+      "by_strip": [
+        2071,
+        539,
+        80,
+        14,
+        4,
+        0
+      ],
+      "first_added": [
+        312,
+        1,
+        66964349,
+        67253839
+      ]
+    }
+  ]
+}
