@@ -5,6 +5,12 @@ AI-assisted review draft. No priority claim or institutional endorsement.
 
 **The question remains open.** This package proves a way to certify families of primitive weird numbers. The step from a finite collection of families to infinitely many remains conditional.
 
+## Latest result
+
+[What a missed prime pair costs](Adaptive.md) uses the stronger ordered-score test already proved in this package. Each failure forces empty intervals whose lengths must fit into the nearby prime gaps. In 97 finite windows, a new test that looks only at the largest gaps certifies at least one match in 40 windows. A [sharpness example](Sharpness.md) shows exactly why the overall density of primes alone cannot settle this question.
+
+[Adaptive.lean](Adaptive.lean) formalizes the finite inequalities under explicit gap-capacity hypotheses. The [new audit](adaptive-verification.json) records 12 additional declarations and rechecks the original ordered-pair implication. The placement of the intervals, the limiting arguments and the example for general sequences are written proofs. **We still need matches at unbounded exponents.**
+
 ## What counts as a complete proof?
 
 A weird number is abundant, yet no subset of its proper positive divisors sums to it. It is primitive if none of its proper divisors is weird. A complete affirmative solution of [part (ii)](https://lefttosolve.com/p/Erdos470.erdos_470.parts.ii) must produce a primitive weird number above every bound. An unconditional proof that all primitive weird numbers are bounded would settle it negatively. [Part (i)](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/470.lean#L38-L48) separately asks whether any weird number is odd. All constructions here are even.
@@ -52,20 +58,25 @@ At k = 8 the left hits label 39, while the right hits 23, 43 and 44. At k = 25 t
 1. [Separate prime counts](Separate-counts.md) derives an asymptotic count on each side from published estimates. Neither total alone determines where the labels overlap.
 2. [The cost of a missed match](Gap-cost.md) gives a sufficient bound on the sum of squared prime gaps near the center. Failure at every label 1 through N forces a lower bound proportional to x times a harmonic sum. The upper bound needed at arbitrarily large exponents is open here.
 
-These two arguments are written mathematics. The Lean audit covers the six declarations listed in [verification.json](verification.json).
+These two arguments are written mathematics. The original Lean audit covers the six declarations listed in [verification.json](verification.json).
 
 [gaps.py](gaps.py) conservatively rounded the gap estimate for 97 choices of k and N. Two were sufficient, both at k = 31, with N = 1 and N = 8. The other 95 outcomes are inconclusive. Direct enumeration at k = 31 and t = 1 found 442 left primes and 481 right primes. All 212,602 pairs passed the margin test. These are additional finite checks, separate from the first scan. [Gap results](gap-results.json).
 
 ## Replay
 
-Use the pinned Lean toolchain and dependencies. Python requires only the standard library. Leave assertions enabled.
+Use the pinned Lean toolchain and dependencies. Use Python 3.10 or newer with only the standard library. The default Lake target builds the original modules. The next command also checks the extension. Leave assertions enabled.
 
 ~~~sh
 lake build
+lake env lean -o Adaptive.olean Adaptive.lean
 python3 -B check.py > replay.json
 cmp results.json replay.json
 python3 -B gaps.py > replay-gaps.json
 cmp gap-results.json replay-gaps.json
+python3 -B replay.py > replay-adaptive.json
+cmp adaptive-counts.json replay-adaptive.json
+python3 -B adaptive_gaps.py > replay-budget.json
+cmp adaptive-gaps.json replay-budget.json
 ~~~
 
 ## Lineage and scope
