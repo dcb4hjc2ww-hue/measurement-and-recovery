@@ -1,6 +1,6 @@
 # What can a measurement recover?
 
-[Download the original 55 files](Fairweather-Measurement-and-Recovery-v2.zip) · Extract the archive before running the checks. The five studies in the first table are inside the archive. The three additions below have their own source directories.
+[Download the original 55 files](Fairweather-Measurement-and-Recovery-v2.zip) · Extract the archive before running the checks. The five studies in the first table are inside the archive. The four number theory studies below have their own source directories.
 
 **Gregory Fairweather · Regis University**  
 Independent research collection · 21 December 2026
@@ -15,10 +15,11 @@ Two different inputs can produce the same observation. To test a shortcut, speci
 | Grid matching (`grid/README.md`) | A uniform lower bound of 12 on eventual recurrence order for every width at least five. | Computer-assisted argument with Lean matrix lemmas. The conjectured exponential rate remains open. |
 | Ordered divisors (`number-theory/README.md`) | A prime-power factor reduces a search for two ordered indices to a smaller divisor test. | Lean equivalence under explicit hypotheses. No general weird-number existence conclusion. |
 
-## Three number theory studies · 25 December 2026
+## Four number theory studies · 25–26 December 2026
 
 These AI-assisted research notes include Lean sources and reproducibility instructions. Each directory specifies its own dependencies and checks. The results are offered for review without a claim of priority.
 
+- [A primitive weird number whose largest prime factor is squared](number-theory/ahmp-question-53/) answers Question 5.3 of Amato, Hasler, Melfi and Parton. Lean verifies that 70,385,835,920,384 is primitive weird and that its largest prime factor, 4099, occurs twice. A separate computational search checks all smaller candidates.
 - [Delayed loss of weirdness](number-theory/delayed-weirdness-6067/) proves that for every bound there is a starting number whose first failure of weirdness under repeated multiplication by 6067 comes later than that bound. The starting number can change with the bound.
 - [Identifying a hidden power of two](number-theory/Lean-sparse-search/) gives an exact criterion for a finite list, odd multiplier cap, round count and test budget. Raising the largest power can improve feasibility only for the original pair {1, 2}.
 - [Matching prime bands for Erdős 470(ii)](number-theory/erdos-470-matching-bands/) proves a sufficient condition and supplies a finite computation. The missing step is to show that matches occur at unbounded exponents. Neither part of Erdős 470 is claimed solved.

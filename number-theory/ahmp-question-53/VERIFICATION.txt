@@ -1,0 +1,25 @@
+Question 5.3 verification, 26 December 2026 UTC
+Mathlib v4.33.1, 0df444a360eaa60ab8c11dca51a86af692955474
+Command   LEAN_NUM_THREADS=2 bash check.sh --search
+Exit      0
+Scope     Lean proof and kernel replay, then separate computational search
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Python 3.12.13
+Apple clang version 21.0.0 (clang-2100.5.3.3)
+ℹ [1196/1197] Built Question53 (4.1s)
+info: Question53.lean:346:0: 'AHMP.gap_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Question53.lean:347:0: 'AHMP.symmetric_minimum' depends on axioms: [propext, Quot.sound]
+info: Question53.lean:348:0: 'AHMP.symmetric_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Question53.lean:349:0: 'AHMP.second_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Question53.lean:350:0: 'AHMP.witness_53' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Question53.lean:351:0: 'AHMP.question_53' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1197 jobs).
+replaying Question53
+PASS  n=70385835920384  sigma=140771671887924  deficient proper divisors=65
+PASS  47136 < excess 47156 < 49092  (adjacent reachable sums)
+PASS  second example=4612600506022608896  excess=15699728
+PASS  small control through 100000  candidates=3
+PASS  Python and C++ agree on all 25600 candidate integers
+PASS  25599 explicit sums of distinct proper divisors checked
+PASS  only survivor through 70385835920384 inclusive is 70385835920384

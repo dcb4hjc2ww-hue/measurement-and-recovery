@@ -1,0 +1,19 @@
+A primitive weird number whose largest prime factor is squared
+Gregory Fairweather, Regis University
+26 December 2026 UTC
+
+Question53.lean incorporates material under the Apache License, Version 2.0.
+A copy of the terms for that material is supplied in LICENSE.upstream.
+
+Copyright 2025 The Formal Conjectures Authors.
+The definition of Erdos470.PrimitiveWeird follows
+https://github.com/google-deepmind/formal-conjectures
+Revision 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+FormalConjectures/ErdosProblems/470.lean
+The definition is placed in a standalone module with different imports,
+comments and theorems. This package addresses AHMP Question 5.3.
+
+Further development and tests by Gregory Fairweather with AI assistance.
+The included license records upstream terms. No separate license has
+been chosen for the original contributions in this review package.
+No institutional endorsement is implied.
