@@ -1,0 +1,41 @@
+Witness passes all square tests, 304 edges, 0 matching antipodal pairs.
+180 representatives counts by matching antipodal pairs [(1, 3), (6, 2), (7, 7), (8, 4), (9, 2), (10, 17), (11, 16), (12, 13), (13, 27), (14, 39), (15, 24), (16, 18), (17, 6), (18, 2)]
+Matched the paper, executable certificate, Lean masks, 448-bit word, edge list and all 180 input rows.
+Prepared 180 reference rows and the counterexample for Merge.
+All 180 reference codes, indices and orbit lengths match the two archived inputs.
+Upstream labelled count 34227200
+Witness passes all square tests, 304 edges, 0 matching antipodal pairs.
+180 representatives counts by matching antipodal pairs [(1, 3), (6, 2), (7, 7), (8, 4), (9, 2), (10, 17), (11, 16), (12, 13), (13, 27), (14, 39), (15, 24), (16, 18), (17, 6), (18, 2)]
+Upstream adjacency digest verified. a7e1a4c00ed8f8b104cf9ac37f5b27796e37693d5134d8b2af8f3c69070dcc02
+Concatenated input SHA-256 e892a5ab2d8cbfba16dae38f6efad134eb631d99ff6f1e503458cb2e16314e8b
+19866 catalogue counts by matching antipodal pairs [(1, 2164), (6, 104), (7, 229), (8, 233), (9, 376), (10, 1118), (11, 1082), (12, 953), (13, 2677), (14, 4183), (15, 3958), (16, 1965), (17, 731), (18, 93)]
+master.csv verified 1416 distinct classes.
+No collisions. Total 1416 orbits, 262019520 labelled solutions.
+Orbits by matching pairs 0=441 1=270 2=173 3=75 4=66 5=14 6=25 7=26 8=34 9=14 10=40 11=28 12=49 13=38 14=50 15=32 16=31 17=7 18=3
+master.csv classes 1416 repeated 0 new 1416
+private/core.csv classes 180 repeated 180 new 0
+private/one.csv classes 1 repeated 1 new 0
+least direction 40 classes 282 labelled 36227520 no matches 122
+least direction 41 classes 461 labelled 97735680 no matches 138
+least direction 42 classes 654 labelled 124830720 no matches 177
+least direction 43 classes 19 labelled 3225600 no matches 4
+total 1416 labelled 262019520 zero 441
+All 4096 words tested against 672 faces each. Rejected 1024, each with 18 squares.
+Distinct labeled 304-edge graphs 3072 first halves 192 partners per half {16}
+Number by x-oriented pole count [(0, 12), (1, 96), (2, 336), (3, 672), (4, 840), (5, 672), (6, 336), (7, 96), (8, 12)]
+Graphs attaining 48 in three directions 24
+Graphs with no saturated coordinate triple 3048
+Same 16 hidden halves as the independent incidence certificate.
+id 116 placements 1 in family 8 stabilizer 72 full orbit 8960
+Graphs matched 8 of 3072 public orbit IDs 1
+Unique public labelled graphs by number of valid axes {1: 8960}
+Unmatched by pattern Counter({'1001': 256, '0110': 256, '0101': 256, '1010': 256, '1000': 255, '1110': 255, '0010': 255, '1101': 255, '0111': 255, '0001': 255, '0100': 255, '1011': 255})
+matching pairs [(0, 441), (1, 270), (2, 173), (3, 75), (4, 66), (5, 14), (6, 25), (7, 26), (8, 34), (9, 14), (10, 40), (11, 28), (12, 49), (13, 38), (14, 50), (15, 32), (16, 31), (17, 7), (18, 3)]
+both d4 [(0, 9), (1, 11), (2, 68), (3, 62), (4, 174), (5, 124), (6, 261), (7, 166), (8, 171), (9, 110), (10, 124), (11, 46), (12, 34), (13, 19), (14, 12), (15, 6), (16, 19)]
+adjacent d4 edges [(0, 6), (1, 4), (2, 11), (3, 16), (4, 204), (5, 198), (6, 112), (7, 274), (8, 235), (9, 23), (10, 238), (11, 45), (12, 7), (13, 32), (14, 4), (16, 7)]
+perfect triples [(14, 1), (16, 2), (17, 1), (18, 23), (19, 12), (20, 8), (21, 337), (23, 2), (24, 760), (27, 246), (28, 11), (31, 13)]
+empty squares [(0, 1416)]
+max q5 [(56, 1416)]
+max q6 [(131, 259), (132, 1157)]
+least q3 [(3, 1297), (4, 86), (5, 31), (6, 2)]
+All short replay checks passed.

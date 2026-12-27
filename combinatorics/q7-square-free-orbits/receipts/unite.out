@@ -1,0 +1,9 @@
+neighbors.csv classes 1112 repeated 0 new 1112
+closed.csv classes 281 repeated 0 new 281
+min40.csv classes 282 repeated 267 new 15
+min41.csv classes 461 repeated 461 new 0
+least direction 40 classes 282 labelled 36227520 no matches 122
+least direction 41 classes 461 labelled 97735680 no matches 138
+least direction 42 classes 646 labelled 121282560 no matches 171
+least direction 43 classes 19 labelled 3225600 no matches 4
+total 1408 labelled 258471360 zero 435

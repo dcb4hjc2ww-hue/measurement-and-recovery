@@ -1,0 +1,15 @@
+processed 250, reached 1408, visits 1234813
+processed 500, reached 1408, visits 2176665
+processed 750, reached 1408, visits 2967118
+processed 1000, reached 1408, visits 3825933
+processed 1250, reached 1408, visits 4984011
+Checked 1416 reached 1416 pending 0 labelled 262019520
+Slack 0: 40749
+Slack 1: 4439
+Slack 2: 3110
+Slack 3: 853
+Slack 4: 409
+Ways 1: 39065
+Ways 2: 274
+Ways 4: 1410
+Fanout 65536 visits 5898109 solutions 45253 changed 4504

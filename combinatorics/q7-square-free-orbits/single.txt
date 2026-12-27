@@ -1,0 +1,21 @@
+Internal squares left 96 counted squares 72 max incidence 3
+Forced omissions [(3, 11), (4, 12), (16, 18), (17, 21), (22, 23), (27, 59), (28, 60), (35, 51), (36, 52), (40, 41), (42, 46), (45, 47)]
+Independent centers [19, 20, 43, 44]
+16 completions, 672 squares per completion, all 120 distance checks passed
+bits,hidden_half,counts_per_direction
+0000,e7ffff18ffe718ff18ffffe7db2db4dbe71e78e77e87e17e,44 44 44 44 44 44 40
+0001,e7ffef18efe718ff18efffe7db3db4dbe75e78e77ec7e17e,45 45 45 43 43 43 40
+0010,e7fff718f7e718ff18f7ffe7dbadb4dbe73e78e77ea7e17e,45 45 45 43 43 43 40
+0011,e7ffe718e7e718ff18e7ffe7dbbdb4dbe77e78e77ee7e17e,46 46 46 42 42 42 40
+0100,e7efff18ffe718ef18ffefe7db2db5dbe71e7ce77e87e57e,45 45 45 43 43 43 40
+0101,e7efef18efe718ef18efefe7db3db5dbe75e7ce77ec7e57e,46 46 46 42 42 42 40
+0110,e7eff718f7e718ef18f7efe7dbadb5dbe73e7ce77ea7e57e,46 46 46 42 42 42 40
+0111,e7efe718e7e718ef18e7efe7dbbdb5dbe77e7ce77ee7e57e,47 47 47 41 41 41 40
+1000,e7f7ff18ffe718f718fff7e7db2dbcdbe71e7ae77e87e37e,45 45 45 43 43 43 40
+1001,e7f7ef18efe718f718eff7e7db3dbcdbe75e7ae77ec7e37e,46 46 46 42 42 42 40
+1010,e7f7f718f7e718f718f7f7e7dbadbcdbe73e7ae77ea7e37e,46 46 46 42 42 42 40
+1011,e7f7e718e7e718f718e7f7e7dbbdbcdbe77e7ae77ee7e37e,47 47 47 41 41 41 40
+1100,e7e7ff18ffe718e718ffe7e7db2dbddbe71e7ee77e87e77e,46 46 46 42 42 42 40
+1101,e7e7ef18efe718e718efe7e7db3dbddbe75e7ee77ec7e77e,47 47 47 41 41 41 40
+1110,e7e7f718f7e718e718f7e7e7dbadbddbe73e7ee77ea7e77e,47 47 47 41 41 41 40
+1111,e7e7e718e7e718e718e7e7e7dbbdbddbe77e7ee77ee7e77e,48 48 48 40 40 40 40

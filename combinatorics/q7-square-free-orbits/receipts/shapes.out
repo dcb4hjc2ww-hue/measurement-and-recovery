@@ -1,0 +1,40 @@
+min40.csv directions 344 unique 344 two-leaf condition 0 bridge shapes 23
+33fdbeded7eca53 masks 23040 graphs per mask 2 classes 1
+33fdbeded7eca71 masks 46080 graphs per mask 2 classes 1
+776b3dffbcd7ca8 masks 11520 graphs per mask 8 classes 3
+776bde7e7bda2d3 masks 11520 graphs per mask 4 classes 2
+776bdfcfc7eb90b masks 11520 graphs per mask 8 classes 3
+77ebdf6f6d9b18e masks 46080 graphs per mask 2 classes 1
+7b3fa5ffb7cc96c masks 11520 graphs per mask 2 classes 1
+7b3fb7cfed30dec masks 5760 graphs per mask 2 classes 1
+7bff7b0fa5cca5f masks 5760 graphs per mask 2 classes 1
+7bff7b0fed00edf masks 5760 graphs per mask 2 classes 1
+168fb7d4fd6b27ee masks 23040 graphs per mask 2 classes 1
+168fb7d4fd7a27ee masks 46080 graphs per mask 2 classes 1
+16addedbf2dee734 masks 46080 graphs per mask 2 classes 1
+16aedbf6f6bdce16 masks 23040 graphs per mask 2 classes 1
+178eb2d4eb7d7deb masks 2880 graphs per mask 8 classes 2
+178ebed7e77eb1d8 masks 5760 graphs per mask 2 classes 1
+178fee7af6d5a5b9 masks 11520 graphs per mask 8 classes 3
+18e7e77ee77e7e81 masks 960 graphs per mask 4096 classes 184
+18e7e7e7e7e7e718 masks 160 graphs per mask 3072 classes 72 prescribed
+19e3e7bde7bdbc46 masks 5760 graphs per mask 8 classes 2
+1be4e7dbe7dbd827 masks 2880 graphs per mask 8 classes 2
+1be5e6dbe7d9da27 masks 5760 graphs per mask 8 classes 3
+3cc3d7bed7be6969 masks 1440 graphs per mask 16 classes 2
+labelled graphs with last axis a minimum 5483520
+min41.csv directions 543 unique 543 two-leaf condition 0 bridge shapes 13
+776b3dffbcd7cac masks 46080 graphs per mask 4 classes 2
+776b3dffbcd7ce8 masks 46080 graphs per mask 4 classes 2
+776bdfcfc7eb90f masks 46080 graphs per mask 4 classes 2
+776bdfcfc7eb92b masks 46080 graphs per mask 4 classes 2
+7b3fa5ffb7cc9ec masks 46080 graphs per mask 2 classes 1
+7b3fa5ffb7dc96c masks 46080 graphs per mask 2 classes 1
+7bff7b0fa5ccadf masks 46080 graphs per mask 2 classes 1
+18e7e77ee77e7e83 masks 7680 graphs per mask 992 classes 246
+18e7e77ee77e7e89 masks 3840 graphs per mask 992 classes 124
+18e7e7e7e7e7e719 masks 3840 graphs per mask 744 classes 92
+19e3e7bde7bdbc47 masks 23040 graphs per mask 8 classes 2
+19e3e7bde7bdbcc6 masks 23040 graphs per mask 8 classes 2
+1be5e6dbe7d9da67 masks 46080 graphs per mask 8 classes 4
+labelled graphs with last axis a minimum 16035840

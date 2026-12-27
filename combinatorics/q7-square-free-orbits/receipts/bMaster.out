@@ -1,0 +1,39 @@
+processed 1 reached 1416 calls 805 skipped 0
+processed 50 reached 1416 calls 117921 skipped 0
+processed 100 reached 1416 calls 196369 skipped 0
+processed 150 reached 1416 calls 464208 skipped 0
+processed 200 reached 1416 calls 570500 skipped 0
+processed 250 reached 1416 calls 612054 skipped 0
+processed 300 reached 1416 calls 670375 skipped 0
+processed 350 reached 1416 calls 706741 skipped 0
+processed 400 reached 1416 calls 920353 skipped 0
+processed 450 reached 1416 calls 1101470 skipped 0
+processed 500 reached 1416 calls 1301424 skipped 0
+processed 550 reached 1416 calls 1424024 skipped 0
+processed 600 reached 1416 calls 1755798 skipped 0
+processed 650 reached 1416 calls 2081938 skipped 0
+processed 700 reached 1416 calls 2390430 skipped 0
+processed 750 reached 1416 calls 2584433 skipped 0
+processed 800 reached 1416 calls 3005261 skipped 0
+processed 850 reached 1416 calls 3189065 skipped 0
+processed 900 reached 1416 calls 3381407 skipped 0
+processed 950 reached 1416 calls 3781983 skipped 0
+processed 1000 reached 1416 calls 3939234 skipped 0
+processed 1050 reached 1416 calls 4354799 skipped 0
+processed 1100 reached 1416 calls 4775826 skipped 0
+processed 1150 reached 1416 calls 4820715 skipped 0
+processed 1200 reached 1416 calls 4851645 skipped 0
+processed 1250 reached 1416 calls 4885712 skipped 0
+processed 1300 reached 1416 calls 4922749 skipped 0
+processed 1350 reached 1416 calls 4958442 skipped 0
+processed 1400 reached 1416 calls 4989013 skipped 0
+Checked 1416 reached 1416 pending 0 labelled 262019520
+slack 0: 40749
+slack 1: 4439
+slack 2: 3110
+slack 3: 853
+slack 4: 409
+ways 1: 45151
+ways 2: 1394
+ways 4: 3015
+calls 4995934 peak 28266 solutions 59999 changed 10439 skipped 0

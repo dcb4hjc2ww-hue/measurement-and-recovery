@@ -1,0 +1,19 @@
+132 56 + 56 orbits 42 tried 195840 passed 68456 feasible 1804 total 1804
+132 56 + 55 orbits 89 tried 5930496 passed 759313 feasible 2548 total 2552
+132 56 + 54 orbits 119 tried 11549952 passed 893327 feasible 2990 total 2994
+132 55 + 55 orbits 122 tried 17315520 passed 984634 feasible 3154 total 3158
+132 Q6 122 orbits 3375360 labelled.
+empty 0 count 122
+min degree 3 count 121
+min degree 4 count 1
+131 56 + 56 orbits 848 tried 195840 passed 131824 feasible 2016 total 37728
+131 56 + 55 orbits 6577 tried 14163456 passed 5059409 feasible 23832 total 77390
+131 56 + 54 orbits 10406 tried 332079360 passed 46415070 feasible 45978 total 111518
+131 55 + 55 orbits 12114 tried 516588096 passed 61916553 feasible 52422 total 121871
+131 Q6 12114 orbits 543928320 labelled.
+empty 0 count 9588
+empty 1 count 2443
+empty 2 count 83
+min degree 2 count 1098
+min degree 3 count 11013
+min degree 4 count 3

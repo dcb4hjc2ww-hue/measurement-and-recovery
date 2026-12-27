@@ -1,0 +1,16 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'SevenCube.endpoints' depends on axioms: [propext]
+'SevenCube.incidenceCount' does not depend on any axioms
+'SevenCube.noSquares' depends on axioms: [propext]
+'SevenCube.everyAntipodeDiffers' depends on axioms: [propext]
+'SevenCube.transports' does not depend on any axioms
+'SevenCube.tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenCube.propagate' does not depend on any axioms
+'SevenCube.intact' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Switches
+replaying Inputs
+'Coverage.count' does not depend on any axioms
+'Coverage.pairs' does not depend on any axioms
+'Coverage.separates' does not depend on any axioms
+'Coverage.missing' depends on axioms: [propext, Quot.sound]
+replaying Compare
