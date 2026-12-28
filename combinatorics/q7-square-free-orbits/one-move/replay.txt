@@ -1,0 +1,27 @@
+Checked all 180 input graphs and the 180 Lean pair witnesses in order.
+Index 123, center 125. Before: 304 edges, square-free, only pair (10,117).
+After: 304 edges, square-free, zero matching pairs.
+Changed graph 18e7e77ee77e7e814abdbde7bde7e798897e7edb7edbdba4a4dbdbe7dbe7e798ff7f699696697fffff7f966969967fffff7f699696697fff
+Square-free graphs with 304 edges and distinct eight-step profiles 1422
+Previous representatives matched by cube symmetries 1416
+Six additional rows [1224, 1228, 1328, 1329, 1330, 1403]
+Rows by exchange size {3: 11847} self-equivalent moves 0 on 0 classes
+Classes with outgoing changes 1389 reaching different classes 1389
+Components 39 sizes (size: count) {1: 33, 10: 2, 269: 2, 365: 1, 466: 1}
+Undirected nonloop links 4757
+Degrees {0: 33, 1: 27, 2: 117, 3: 51, 4: 194, 5: 18, 6: 309, 7: 59, 8: 214, 9: 137, 10: 20, 11: 206, 12: 7, 13: 10, 14: 8, 17: 2, 18: 2, 19: 2, 20: 4, 21: 2}
+Largest component diameter 18
+From 180 reference classes 2 components and 735 classes reachable, 687 unreachable
+Components with a reference member by size {269: 1, 466: 1}
+Fewest additional starts to reach all 37
+Maximum distance from reference among reachable classes 8
+Verified 4757 undirected links. All six additional rows are isolated.
+Reference classes and move certificates verified 180 11847
+Components 39 by size {1: 33, 10: 2, 269: 2, 365: 1, 466: 1}
+Components with a reference member (min row, size, reference count) [(2, 466, 177), (27, 269, 3)]
+Classes by minimum moves from the reference {0: 180, 1: 159, 2: 85, 3: 119, 4: 77, 5: 62, 6: 43, 7: 8, 8: 2}
+Reachable 735 unreachable 687 extra starts 37
+No matched antipodes by distance {-1: 259, 1: 6, 2: 41, 3: 69, 4: 32, 5: 25, 6: 9, 7: 3, 8: 1} (-1 means unreachable)
+Additional starts by local row [1, 28, 96, 97, 98, 99, 100, 101, 102, 103, 254, 255, 256, 257, 258, 259, 260, 270, 271, 273, 274, 1187, 1188, 1224, 1225, 1226, 1227, 1228, 1229, 1230, 1324, 1325, 1328, 1329, 1330, 1351, 1403]
+Shortest path to no match, 1-based reference row 124 (local row, move number, local row) [(501, 5155, 194)]
+Verified every entry of paths/reachability.csv.

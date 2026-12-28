@@ -24,9 +24,11 @@ These AI-assisted research notes include Lean sources and reproducibility instru
 - [Identifying a hidden power of two](number-theory/Lean-sparse-search/) gives an exact criterion for a finite list, odd multiplier cap, round count and test budget. Raising the largest power can improve feasibility only for the original pair {1, 2}.
 - [Matching prime bands for Erdős 470(ii)](number-theory/erdos-470-matching-bands/) proves a sufficient condition and supplies a finite computation. The missing step is to show that matches occur at unbounded exponents. Neither part of Erdős 470 is claimed solved.
 
-## Combinatorics · 27 December 2026
+## Combinatorics · 28 December 2026
 
-[A missing class in the seven-dimensional cube](combinatorics/q7-square-free-orbits/) answers the coverage question in [Minamoto’s Open Problem 3](https://arxiv.org/pdf/2603.29127v5#page=50). A square-free graph with 304 edges differs from every catalogue entry in a single test on opposite vertices. The [two-page note](combinatorics/q7-square-free-orbits/Antipodal-test-Q7.pdf) explains the proof. Separate computational certificates give a lower bound of 1,416 symmetry classes. The total remains open.
+[One move beyond the seven-cube catalogue](combinatorics/q7-square-free-orbits/one-move/) gives an explicit answer to the coverage part of [Minamoto’s Open Problem 3](https://arxiv.org/pdf/2603.29127v5#page=50). Replacing three edges at one vertex with three others produces a 304-edge square-free graph outside all 180 reference classes. Lean checks the example and its separation. A separate computational certificate establishes **at least 1,422 classes**. Single-vertex exchanges reach exactly 735 from the catalogue. All six additions to the earlier list are isolated under this rule.
+
+[Earlier study](combinatorics/q7-square-free-orbits/) · [Two-page proof of the original counterexample](combinatorics/q7-square-free-orbits/Antipodal-test-Q7.pdf) · [Shortest paths](combinatorics/q7-square-free-orbits/one-move/paths/reachability.csv)
 
 ## Where the threads meet
 
