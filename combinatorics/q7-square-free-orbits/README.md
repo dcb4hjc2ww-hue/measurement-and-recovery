@@ -1,21 +1,33 @@
-# A missing class in the seven-dimensional cube
+# Square-free subgraphs of the seven-cube
 
-Gregory Fairweather · Regis University · research draft · 27 December 2026
+Gregory Fairweather · Regis University · 28 December 2026
+
+## Full enumeration for independent review
+
+[Read the proof and census](enumeration/) · [Download the source and certificates](Q7-enumeration-source.zip) · [See the marking argument](enumeration/Q7/PROOF.md)
+
+The count gives **1,422 symmetry classes** and **265,245,120 labelled graphs** with 304 edges and no four-cycle. All 180 public examples occur in distinct classes. The other 1,242 classes were absent from that sample. Every graph has exactly 32 vertices of degree four and 96 of degree five.
+
+Extract the archive and enter `Q7-enumeration`. Run `python3 -B Audit/check_maps.py` to verify the explicit maps. Run `JOBS=4 bash reproduce.sh` to rebuild the count and construction. The proof uses computation, with selected lemmas checked in Lean. Independent replication is welcome.
+
+Archive SHA-256 `d60326d6a284813334f9c964bc182373137e4e124f950a045d18d3bf91cf61fe`
+
+## Earlier results
 
 **[28 December update · one move beyond the catalogue](one-move/)**
 
-A single exchange at one vertex gives an explicit counterexample starting from a listed graph. The new certificates match every earlier row to a graph in the larger list and raise the lower bound from 1,416 to **1,422**. Exactly 735 classes are reachable from the 180 published representatives by repeated single-vertex exchanges. The exact total is a separate question.
+A single exchange at one vertex gives an explicit counterexample starting from a listed graph. The new certificates match every earlier row to a graph in the larger list and raise the lower bound from 1,416 to **1,422**. Exactly 735 classes are reachable from the 180 published representatives by repeated single-vertex exchanges. The full enumeration above addresses the exact total.
 
 ## Original study of 27 December
 
-**The published list misses a class.** Opposite vertices in our example always have different sets of incident directions. In every listed graph some opposite pair agrees. This single test settles the coverage question in [Minamoto, Open Problem 3](https://arxiv.org/pdf/2603.29127v5#page=50). It leaves the exact total open. The seven-cube result does not settle the asymptotic [Erdős problem 86](https://www.erdosproblems.com/86).
+**The published list misses a class.** Opposite vertices in our example always have different sets of incident directions. In every listed graph some opposite pair agrees. This single test settles the coverage question in [Minamoto, Open Problem 3](https://arxiv.org/pdf/2603.29127v5#page=50). That example alone gives no exact count. The seven-cube result does not settle the asymptotic [Erdős problem 86](https://www.erdosproblems.com/86).
 
 **[Two-page research note](Antipodal-test-Q7.pdf)**
 
 1. [Start with the counterexample](Coverage.md). Its validity and separation can be checked without the large search.
 2. [How the construction works](Four-switches.md) classifies one fixed crossing pattern.
 3. [The earlier census](Census.md) certifies a lower bound of 1,416 classes. The minimum-direction cases 40 and 41 use the published [extremal bounds](https://arxiv.org/pdf/2611.27284v3#page=2).
-4. [The degree question](Degrees.md) gives necessary conditions for a counterexample to Open Problem 4. That question remains open.
+4. [The degree question](Degrees.md) gives necessary conditions for a counterexample to Open Problem 4. The enumeration above now checks the degree sequence for every class.
 5. [Balanced splits at 42](Balanced.md) covers all 433 classes admitting a 131+131 minimum split. The result refines the scope of the census without increasing its count.
 
 The [upstream MIT license](UPSTREAM-LICENSE.txt) applies to Minamo Minamoto's reference material. The dataset provenance and pinned source links are given below.

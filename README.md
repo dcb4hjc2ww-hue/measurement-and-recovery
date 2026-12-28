@@ -26,6 +26,10 @@ These AI-assisted research notes include Lean sources and reproducibility instru
 
 ## Combinatorics · 28 December 2026
 
+[Full seven-cube enumeration for independent review](combinatorics/q7-square-free-orbits/enumeration/) · [Download source and certificates](combinatorics/q7-square-free-orbits/Q7-enumeration-source.zip)
+
+For Minamoto’s Open Problems 3 and 4, the computer-assisted count gives **1,422 symmetry classes** of 304-edge square-free subgraphs of Q₇. Every graph has 32 vertices of degree four and 96 of degree five. The proof compares a count of marked graphs with the contributions of the representatives. C++ and Python check the enumeration. Lean checks selected lemmas.
+
 [One move beyond the seven-cube catalogue](combinatorics/q7-square-free-orbits/one-move/) gives an explicit answer to the coverage part of [Minamoto’s Open Problem 3](https://arxiv.org/pdf/2603.29127v5#page=50). Replacing three edges at one vertex with three others produces a 304-edge square-free graph outside all 180 reference classes. Lean checks the example and its separation. A separate computational certificate establishes **at least 1,422 classes**. Single-vertex exchanges reach exactly 735 from the catalogue. All six additions to the earlier list are isolated under this rule.
 
 [Earlier study](combinatorics/q7-square-free-orbits/) · [Two-page proof of the original counterexample](combinatorics/q7-square-free-orbits/Antipodal-test-Q7.pdf) · [Shortest paths](combinatorics/q7-square-free-orbits/one-move/paths/reachability.csv)
