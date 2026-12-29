@@ -26,6 +26,10 @@ These AI-assisted research notes include Lean sources and reproducibility instru
 
 ## Combinatorics · 28 December 2026
 
+[Every time through a quarter of the cube](combinatorics/hypercube-interval/) · [Four-page proof](combinatorics/hypercube-interval/Hypercube-Interval.pdf) · [Lean theorem](combinatorics/hypercube-interval/Interval.lean)
+
+For every dimension $d\ge 2$, a minimum zero forcing set in the binary cube can finish in exactly **any chosen number of parallel rounds from 1 through $2^{d-2}$**. A reflected Gray order gives an explicit construction. This answers the interval question in [Brimkov, Cameron and Grubbs, Section 6](https://arxiv.org/pdf/2507.10826#page=17). Whether all times above this range up to the true maximum occur remains open. The proof and Lean sources are available for independent review.
+
 [Full seven-cube enumeration for independent review](combinatorics/q7-square-free-orbits/enumeration/) · [Download source and certificates](combinatorics/q7-square-free-orbits/Q7-enumeration-source.zip)
 
 For Minamoto’s Open Problems 3 and 4, the computer-assisted count gives **1,422 symmetry classes** of 304-edge square-free subgraphs of Q₇. Every graph has 32 vertices of degree four and 96 of degree five. The proof compares a count of marked graphs with the contributions of the representatives. C++ and Python check the enumeration. Lean checks selected lemmas.

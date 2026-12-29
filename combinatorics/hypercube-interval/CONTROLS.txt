@@ -1,0 +1,4 @@
+Rejected a correct start labeled with the wrong time
+Rejected one blue vertex missing
+Rejected a duplicated row
+Rejected a missing dimension

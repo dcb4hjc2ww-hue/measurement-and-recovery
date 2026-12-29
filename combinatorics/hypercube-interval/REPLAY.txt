@@ -1,0 +1,26 @@
+Q2 endpoint 1, singleton rounds 0, final two waves 0+2
+Q2 [1,1] verified
+Q3 endpoint 2, singleton rounds 0, final two waves 2+2
+Q3 [1,2] verified
+Q4 endpoint 4, singleton rounds 1, final two waves 3+2
+Q4 [1,4] verified
+Q5 endpoint 8, singleton rounds 3, final two waves 4+2
+Q5 [1,8] verified
+Q6 endpoint 16, singleton rounds 7, final two waves 5+2
+Q6 [1,16] verified
+Q7 endpoint 32, singleton rounds 15, final two waves 6+2
+Q7 [1,32] verified
+Q8 endpoint 64, singleton rounds 31, final two waves 7+2
+Q8 [1,64] verified
+Q9 endpoint 128, singleton rounds 63, final two waves 8+2
+Q9 [1,128] verified
+Q10 endpoint 256, singleton rounds 127, final two waves 9+2
+Q10 [1,256] verified
+Q11 endpoint 512, singleton rounds 255, final two waves 10+2
+Q11 [1,512] verified
+Q12 endpoint 1024, singleton rounds 511, final two waves 11+2
+Q12 [1,1024] verified
+Q13 endpoint 2048, singleton rounds 1023, final two waves 12+2
+Q13 [1,2048] verified
+Q14 endpoint 4096, singleton rounds 2047, final two waves 13+2
+Q14 [1,4096] verified. All 8191 starts verified.

@@ -1,0 +1,1 @@
+Verified 8,178 single exchanges through Q14. No vertex was used twice within a chain.

@@ -1,0 +1,11 @@
+Q2: 1 starts, 1 previous-round checks passed
+Q3: 2 starts, 3 previous-round checks passed
+Q4: 4 starts, 10 previous-round checks passed
+Q5: 8 starts, 36 previous-round checks passed
+Q6: 16 starts, 136 previous-round checks passed
+Q7: 32 starts, 528 previous-round checks passed
+Q8: 64 starts, 2080 previous-round checks passed
+Q9: 128 starts, 8256 previous-round checks passed
+Q10: 256 starts, 32896 previous-round checks passed
+Q11: 512 starts, 131328 previous-round checks passed
+Total starts and rounds: 1023 175274

@@ -1,0 +1,42 @@
+Mathlib revision: 0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Building Timing from source
+Building PathClock from source
+Building Minimum from source
+Building GrayOrder from source
+Building GrayClock from source
+Building GrayGuard from source
+'Quarter.Walk.exactTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building GraySize from source
+'Quarter.existsOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Interval from source
+Quarter.fullInterval (d T : ℕ) (hd : 2 ≤ d) (pos : 1 ≤ T) (le : T ≤ 2 ^ (d - 2)) :
+  ∃ S,
+    Nat.card (Subtype S) = 2 ^ (d - 1) ∧
+      (∀ (x : Point (Fin d)), Blue Edge S T x) ∧
+        (∀ t < T, ¬∀ (x : Point (Fin d)), Blue Edge S t x) ∧
+          ∀ (R : (Fin d → Bool) → Prop) (u : ℕ),
+            (∀ (x : Point (Fin d)), Blue Edge R u x) → Nat.card (Subtype S) ≤ Nat.card (Subtype R)
+'Quarter.fullInterval' depends on axioms: [propext, Classical.choice, Quot.sound]
+Source build complete. Rechecking Interval with leanchecker --fresh.
+replaying Interval with --fresh
+Interval replay succeeded.
+
+Second clean build via Lake. A temporary path manifest reused the pinned local
+mathlib checkout. This accounts for the git/path source-kind warning.
+The distributed toolchain, lakefile and eight source modules were unchanged.
+✔ [271/359] Built Timing (342ms)
+✔ [549/670] Built PathClock (356ms)
+✔ [1132/1138] Built GrayOrder (585ms)
+✔ [1133/1138] Built GrayClock (387ms)
+✔ [1134/1138] Built Minimum (1.4s)
+ℹ [1135/1138] Built GrayGuard (643ms)
+info: GrayGuard.lean:242:0: 'Quarter.Walk.exactTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1136/1138] Built GraySize (1.1s)
+info: GraySize.lean:64:0: 'Quarter.existsOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1137/1138] Built Interval (1.2s)
+info: Interval.lean:112:0: 'Quarter.fullInterval' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1138 jobs).
+LEAN_NUM_THREADS=1 lake env leanchecker --fresh Interval -v
+replaying Interval with --fresh
+Fresh Lake verification passed.
